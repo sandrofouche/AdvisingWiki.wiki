@@ -4,7 +4,7 @@
 
 1. Review the [MC Course Placement Guides](https://www.montgomerycollege.edu/admissions-registration/course-placement-guides.html) and identify which placement process applies.
 2. Review the current [MC Math Guided Placement](https://www.montgomerycollege.edu/academics/stem-and-health-sciences/mathematics-statistics-data-science/math-guided-placement.html) and ALEKS status when applicable.
-3. Review the current [MC English and Reading placement process](https://www.montgomerycollege.edu/academics/liberal-arts-and-education/english-and-reading/index.html) and confirm English placement or an alternate placement method.
+3. Review the current [MC English and Reading placement process](https://www.montgomerycollege.edu/academics/liberal-arts-and-education/english-and-reading/index.html#cust-04-collapse-d13e587-1-content) and confirm English placement or an alternate placement method.
 4. Review [MC AP equivalencies](https://www.montgomerycollege.edu/_documents/academics/credit-for-prior-learning/ap-exams-and-mc-equivalencies.pdf) and the [Office of Learning Recognition and Advancement](https://www.montgomerycollege.edu/academics/learning-recognition-and-advancement/) when AP or other prior-learning credit may affect placement or registration.
 5. Record placement results, exemptions, prerequisites, and unresolved questions.
 6. Resolve ambiguous placement or prerequisite cases before recommending registration.

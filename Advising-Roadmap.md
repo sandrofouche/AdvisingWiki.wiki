@@ -14,6 +14,8 @@ For a new or returning student, use [[New MC CS students|New Students: First Ste
 
 Review [[MC Computer Science AA]] and [[Course Planning and Prerequisites]]. Check catalog-year requirements, prerequisites, repeats, degree audit, course availability, and realistic workload. Update Starfish and document the advising rationale.
 
+If the student's objective is still broad, use [[Choosing an MC Program or Credential]] before selecting the concentration or credential. Clarify the difference between Computer Science, Information Sciences and Systems, associate degrees, and certificates.
+
 If the student already holds a bachelor's degree or higher, review [[Post-Baccalaureate and Master's Pathways]] before defaulting to an associate-degree plan. Determine whether focused prerequisite coursework or a graduate pathway better matches the student's objective.
 
 ## 4. Check the plan against the destination

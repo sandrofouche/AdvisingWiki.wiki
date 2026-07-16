@@ -2,6 +2,8 @@
 
 This page is the advisor index for Montgomery College’s Computer Science and Technologies program. It covers the two associate-degree concentrations and the two credit certificates listed on the current MC program page.
 
+For the initial program-choice conversation, see [[Choosing an MC Program or Credential]].
+
 ## Credentials in the program
 
 | Credential | Primary advising use | Reference |
@@ -24,6 +26,10 @@ Use the worksheet for planning and tracking only. It does not replace the curren
  - [Data Science AS: 416 worksheet](https://www.montgomerycollege.edu/_documents/counseling-and-advising/advising-worksheets/current-catalog/416.pdf) — the supplied local file name says “Programming Certificate,” but the worksheet itself is labeled Data Science AS.
 
 The [MC Advising Worksheets index](https://www.montgomerycollege.edu/degreeplanning) is the source for the current worksheet set and revised versions.
+
+## Related computing programs
+
+Cybersecurity is a separate MC program rather than one of the Computer Science and Technologies credentials listed above. Review the [Cybersecurity AAS](https://www.montgomerycollege.edu/academics/programs/cybersecurity/cybersecurity-aas-degree.html/1000) and its current transfer agreements before recommending it for a transfer or career goal. See [[Cybersecurity and AI Advising]] for the distinction between a career-oriented cybersecurity plan and a broadly transferable CS/AI preparation plan.
 
 ## Advisor checks across all credentials
 

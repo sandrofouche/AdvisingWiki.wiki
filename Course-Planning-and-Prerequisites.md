@@ -40,4 +40,10 @@ Programming courses require regular practice outside class. Avoid recommending s
 
 Do not assume that taking a course early is always better. A course taken after its prerequisite knowledge is secure may reduce the risk of repeating it and delaying later courses.
 
+## Electives should preserve options
+
+When the student has a likely destination, use electives strategically rather than filling them with whichever course is most convenient. Examples include MATH 284 for linear-algebra preparation, PSYC 100 for HCI or human-centered AI interests, a foreign-language course when the destination requires it, and a second lab-science course when the destination requires a sequence. Confirm the destination's equivalency and catalog year before treating any course as a guaranteed requirement match.
+
+See [[Transfer Planning]] for destination-specific examples, including UMBC science and language sequencing and UMD Computer Science Upper-Level Concentration prerequisites.
+
 Last reviewed: July 2026

@@ -16,6 +16,7 @@ The Computer Science and Technologies AA, Information Sciences and Systems conce
  - Do not substitute this concentration for the Computer Science concentration without checking the destination’s lower-level mathematics, science, programming, and theory requirements.
  - The concentration is available fully online according to MC’s program information; confirm course availability and the student’s preferred modality each term.
  - Check the destination program before recommending electives. The same MC course may apply as a major course, elective, or general credit depending on the destination.
+ - For UMD Information Science, consider CMSC 206 as a program elective when appropriate. UMD's current transfer database lists MC CMSC 206 as accepted as INST 126, a required benchmark; recheck the database for the student's transfer term.
  - Use [[Transfer Planning]] and [[Transfer Institutions Comparison]] to distinguish CS, Information Science, Information Systems, IT, and cybersecurity pathways.
 
 ## Advisor decision point
