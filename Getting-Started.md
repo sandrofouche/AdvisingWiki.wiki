@@ -1,35 +1,37 @@
-# Getting Started
+# Advising Intake: Getting Started
 
-Use these questions to prepare for an advising conversation. You do not need to have every answer before meeting with an advisor.
+Use these prompts during an advising appointment or intake review. Select only the questions relevant to the student’s situation.
 
-## Your current situation
+## Student situation
 
- - Are you a new student, returning student, transfer student, or still exploring?
- - Have you already applied to Montgomery College and activated your MyMC account?
- - Do you have prior college, AP, CLEP, or other credit that should be evaluated?
- - Are you planning to attend full time, part time, or online?
+ - What is the student’s current status, catalog year, declared program, and credit total?
+ - Has the student applied, activated MyMC, completed orientation, and cleared registration holds?
+ - What prior college, AP, CLEP, military, or other credit requires evaluation?
+ - What enrollment pattern, modality, campus, work schedule, or accessibility consideration affects the plan?
 
-## Your goals
+## Student goals
 
- - What would you like to do after Montgomery College: transfer, work, earn an associate degree, complete a certificate, or explore?
- - Where do you imagine yourself in five or ten years?
- - What parts of computing interest you most: software development, data, cybersecurity, systems, web development, hardware, teaching, or something else?
- - Which transfer institutions or programs are you considering?
+ - Is the immediate objective graduation, transfer, employment, a certificate, or exploration?
+ - Which computing area is the student considering: software, data, cybersecurity, systems, web, hardware, teaching, or another field?
+ - Which transfer institutions, campuses, delivery modes, or majors are under consideration?
+ - Does the student have an alternate destination or major if the primary route is selective?
 
-## Your preparation
+## Student preparation
 
- - Have you completed English and math placement?
- - What mathematics course did you most recently complete, and when?
- - Have you taken a programming course or worked on programming independently?
- - Are there work, family, transportation, financial, technology, or scheduling constraints we should consider?
+ - What are the English and math placement results, and which placement rules apply?
+ - What mathematics and programming coursework has the student completed, including grades and repeats?
+ - Does the student have AP or other prior-learning credit? Check the current [MC AP equivalencies](https://www.montgomerycollege.edu/_documents/academics/credit-for-prior-learning/ap-exams-and-mc-equivalencies.pdf) before planning the first registration.
+ - Are there work, family, transportation, financial, technology, health, or scheduling constraints?
+ - Are there early indicators of academic risk, disengagement, or a need for a coordinated referral?
 
-## Bring to your advising appointment
+## Advising record to collect
 
- - Your student ID number and MC email address
- - Placement results and any prior transcripts
- - A short list of possible courses or transfer institutions
- - Questions about your degree plan, workload, and next step
+ - Student ID and MC email address
+ - Degree audit, placement results, and prior transcripts
+ - Current plan and the student’s stated objective
+ - Destination requirements or transfer-program links
+ - Agreed next action, responsible person, and deadline
 
-Next: [[Advising Roadmap]] or [[New MC CS students|New Students: First Steps]].
+Next advisor reference: [[Advising Roadmap|Advisor Roadmap]] or [[New MC CS students|New Student Advising Checklist]].
 
 Last reviewed: July 2026

@@ -1,30 +1,46 @@
 # Computer Science Department Advising Wiki
 
-Welcome to the Montgomery College Computer Science advising wiki. Use this site to plan your first semester, complete the Computer Science and Technologies degree, prepare for transfer, and find support.
+This is an internal reference for Montgomery College faculty advisors supporting Computer Science and related computing students. Use it to structure advising conversations, identify transfer risks, and locate the current institutional source of record.
 
-Start with the path that best describes your situation:
+Use the advisor workflow:
 
  - [[Advising Roadmap]] — the complete advising sequence
- - [[Getting Started]] — questions to identify your goals and next step
- - [[New MC CS students|New Students: First Steps]] — admissions, placement, registration, and orientation
- - [[Placement and First Registration]] — placement results, course selection, and registration
- - [[MC Computer Science AA]] — degree requirements and suggested sequence
- - [[Transfer Planning]] — how to choose and prepare for a four-year institution
+ - [[Getting Started]] — intake prompts and advising data to collect
+ - [[New MC CS students|New Students: First Steps]] — advisor checklist for new students
+ - [[Placement and First Registration]] — placement and first-registration checkpoints
+ - [[Course Planning and Prerequisites]] — sequencing, General Education lists, and prerequisite checks
+ - [[MC Programs and Credentials]] — Computer Science and Technologies degrees and certificates
+ - [[Post-Baccalaureate and Master's Pathways]] — advising students who already hold a bachelor's degree or higher
+ - [[MC Computer Science AA]] — program and catalog-year reference
+ - [[Transfer Planning]] — destination review and escalation workflow
+ - [CSRankings](https://csrankings.org/) — research-oriented destination discovery; see [[Transfer Planning]] for how to use it
 
 ## Common destinations
 
  - [[Transfer Institutions Comparison]]
    - [[University of Maryland, College Park]]
    - [[University of Maryland, Baltimore County]]
+   - [[University of Maryland Global Campus]]
+   - [[Universities at Shady Grove]]
+   - [[Georgia Institute of Technology]]
+   - [[Virginia Tech]]
+   - [[Towson University]]
+   - [[Frostburg State University]]
+   - [[Howard University]]
+   - [[Bowie State University]]
+   - [[Salisbury University]]
+   - [[University of Maryland Eastern Shore]]
+   - [[Morgan State University]]
 
 ## Support
 
+ - [[Department Contacts and Forms]] — advising Zoom, department email, and frequently used MC forms
  - [[Course Planning and Prerequisites]]
  - [[Academic Support and Student Resources]]
- - [[FAQ]]
+ - [[FAQ|Advisor Quick Reference]]
 
 ## Wiki maintenance
 
-Information about placement, degree requirements, transfer admission, and deadlines can change. Confirm important decisions with an MC advisor and the destination institution. Each advising page should include a **Last reviewed** date and official source links.
+Information about placement, degree requirements, transfer admission, and deadlines can change. Use this wiki to prepare an advising conversation, not as a substitute for the current catalog, articulation database, or destination institution’s official decision.
 
 Last reviewed: July 2026

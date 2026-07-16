@@ -1,6 +1,6 @@
-# Academic Support and Student Resources
+# Advisor Referral: Academic Support and Student Resources
 
-Use support early and regularly. Asking for help is part of a successful academic plan.
+Use this page to identify referral options. Match the referral to the advising concern, document the referral in the appropriate MC system, and follow up when it affects persistence or registration.
 
 ## Academic support
 
@@ -16,6 +16,6 @@ Use support early and regularly. Asking for help is part of a successful academi
  - [Student Career and Employment Services](https://www.montgomerycollege.edu/life-at-mc/student-career-and-employment-services/)
  - [MC Library](https://library.montgomerycollege.edu/)
 
-When contacting an office, use your MC email and include your student ID number when appropriate. Do not send sensitive information such as passwords or full financial-account details by email.
+When making a referral, provide the student with the office’s current contact method and explain what information they should bring. Do not send passwords or unnecessary sensitive financial or health information by email.
 
 Last reviewed: July 2026

@@ -1,28 +1,28 @@
-# Frequently Asked Questions
+# Advisor Quick Reference
 
-## Do I need to know how to program before taking Computer Science?
+## Does a student need prior programming experience?
 
-No. Start at the course level indicated by your placement, prior credit, and advisor’s review. Regular practice and attending support sessions are more important than arriving with advanced experience.
+No. Recommend the course level indicated by placement, prior credit, prerequisites, and advisor review. Do not use prior informal experience as a substitute for a prerequisite without confirming MC policy.
 
-## Should I choose courses based on the transfer school I hope to attend?
+## Should the MC plan be checked against the transfer destination?
 
-Yes. Course equivalencies and major requirements vary. Compare destinations before choosing lab science, mathematics, and electives.
+Yes. Course equivalencies and major requirements vary. Check destinations before recommending lab science, mathematics, and electives.
 
-## Does completing the MC Computer Science AA guarantee admission to a university’s Computer Science major?
+## Does the MC Computer Science AA guarantee admission to a destination’s CS major?
 
-No. The AA can prepare you for transfer, but each institution controls admission, major eligibility, course equivalencies, and deadlines.
+No. The AA can prepare a student for transfer, but each institution controls admission, major eligibility, course equivalencies, and deadlines.
 
-## What if I am not ready for calculus or programming?
+## What should an advisor do if a student is not ready for calculus or programming?
 
-Review placement results, prerequisite options, and a realistic sequence with an advisor. A slower plan can be better than taking a course without the preparation needed to succeed.
+Review placement results, prerequisite options, workload, and a realistic sequence. A slower plan may be preferable to a schedule that creates a repeat or delays the prerequisite chain.
 
-## When should I meet with an advisor?
+## When should the plan be reviewed?
 
-Meet before your first registration, before major prerequisite sequences, after roughly 30 credits, before graduation, and before submitting a transfer application.
+Review before first registration, before major prerequisite sequences, after roughly 30 credits, before graduation, and before a transfer application.
 
-## What if I need accommodations or additional support?
+## When should an advisor make a support referral?
 
-Contact [Disability Support Services](https://www.montgomerycollege.edu/counseling-and-advising/disability-support-services/) early. Also review [[Academic Support and Student Resources]].
+Use [[Academic Support and Student Resources]] and refer early to [Disability Support Services](https://www.montgomerycollege.edu/counseling-and-advising/disability-support-services/) when the student requests or appears to need accommodations or coordinated support.
 
 ## Which page is the official source of requirements?
 

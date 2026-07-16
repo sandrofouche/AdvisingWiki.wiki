@@ -1,0 +1,19 @@
+# Morgan State University
+
+Morgan State University is Maryland’s public urban research university and an HBCU with a Bachelor of Science in Computer Science.
+
+## Official sources
+
+ - [Morgan transfer applicants](https://www.morgan.edu/office-of-undergraduate-admissions-and-recruitment/how-to-apply/transfer-applicants)
+ - [Morgan transfer admission requirements](https://www.morgan.edu/office-of-undergraduate-admission-and-recruitment/how-to-apply/transfer-applicants/admission-requirements)
+ - [Morgan transfer evaluation and articulation](https://www.morgan.edu/office-of-the-registrar/transfer-evaluation-and-articulation-services)
+ - [Morgan Computer Science transfer guide in ARTSYS](https://artsys.usmd.edu/program_transfer_guides/3532?sender_university_id=1768)
+
+## Advising implications
+
+ - Morgan’s transfer admission requirements vary by transferable-credit band; verify GPA, high-school transcript, and test-score rules for the student’s credit total.
+ - Morgan requires official transcripts from each institution and provides Bear TraP for an estimate; the official transfer evaluation remains the source of record.
+ - Review the current Computer Science articulation guide before recommending MC courses, grades, or degree timing.
+ - Check Morgan’s residency rule and any scholarship or transfer-incentive deadlines separately from admission.
+
+Last reviewed: July 2026

@@ -2,21 +2,59 @@
 
 The Computer Science major at UMD College Park is a selective Limited Enrollment Program (LEP). Read the [official CS LEP FAQ](https://undergrad.cs.umd.edu/cs-lep-faq-effective-fall-2024) and the [current LEP guidelines](https://lep.umd.edu/).
 
-## What students should understand
+UMD's [Computing Majors](https://studentsuccess.umd.edu/computing-majors) resource describes twelve majors focused on computing, data, and information sciences. UMD should therefore be advised as a destination with multiple computing pathways, not as a single CS-admission decision. However, several of those alternatives are also Limited Enrollment Programs (LEPs), especially programs in the A. James Clark School of Engineering and the Robert H. Smith School of Business.
+
+## Advising implications
 
  - Admission to UMD does not necessarily mean admission to the Computer Science major.
  - Internal and external transfer admission to Computer Science is selective and space-limited.
  - Completing gateway courses does not guarantee admission under the newer rules.
  - The selective review may consider academic performance, gateway-course performance, projects, research, activities, awards, and academic goals.
- - Students should identify an alternate major or related computing pathway before applying.
- - Students who matriculated at a Maryland community college or USM institution before Fall 2024 may have a different transition rule; the official FAQ states that the older pathway ends with entry into the major by Spring 2028.
+ - Advisors should require an alternate major or related computing pathway in the transfer discussion.
+ - Students who matriculated at a Maryland community college or USM institution before Fall 2024 may have a different transition rule; verify the applicable cohort with UMD before advising.
+
+## If Computer Science admission is not available
+
+When a student identifies UMD as the only acceptable destination, ask what they want to do with computing before treating CS admission as the only successful outcome. A student who is not admitted to the CS LEP may still find a strong fit in another UMD computing major, depending on preparation, interests, and admission requirements.
+
+Discuss these possibilities when they match the student's goals:
+
+ - [Information Science (BSIS)](https://ischool.umd.edu/academics/undergraduate/) — combines programming, databases, information systems, data analytics, design, and organizational/social-context coursework.
+ - [Computer Engineering](https://ece.umd.edu/undergraduate/degrees/bs-computer-engineering) — hardware/software interaction, circuits, systems, programming, and engineering; this is also an LEP and must be evaluated separately.
+ - [Immersive Media Design](https://imd.umd.edu/undergraduate/) — technical or creative pathways combining computing, interactive media, and design; verify the applicable LEP and track rules.
+ - [Social Data Science](https://sdsc.umd.edu/) — data science applied to social-science domains, with programming, data analysis, and domain specialization.
+ - [Technology and Information Design](https://ischool.umd.edu/academics/undergraduate/technology-and-information-design/) — user-centered technology and information design, with less emphasis on the traditional CS theory sequence.
+ - Other options listed on UMD's [Computing Majors](https://studentsuccess.umd.edu/computing-majors) page, including geospatial data science, cybersecurity-related pathways, and biocomputational programs where the student's interests and preparation align.
+
+Do not describe these majors as consolation options. Compare the curriculum, admission process, career direction, use of the student's completed MC coursework, and the student's actual interests. In particular, confirm whether the alternative is itself an LEP, whether the student applies directly to the major or after admission, and which MC courses will apply.
+
+### LEP caution for alternatives
+
+The [UMD LEP portal](https://lep.umd.edu/) should be checked for every proposed alternative. Examples relevant to computing advising include:
+
+ - Computer Engineering and other engineering majors: review the engineering LEP requirements and gateway sequence.
+ - Information Science and other Smith School of Business majors: the Business LEP includes Information Systems and has its own gateway courses, credit threshold, GPA standard, and competitive review.
+ - Immersive Media Design — Computing: review the applicable LEP rules and distinguish the Computing track from the Emerging Creatives track.
+
+Meeting gateway requirements does not guarantee admission when the program uses selective or space-available review. An alternative should be presented as a viable pathway only after its own admission requirements and fit have been evaluated.
+
+## Required advising conversation
+
+Before the student applies, document:
+
+ - The UMD CS LEP gateways, required grades, GPA standard, and applicable cohort rules
+ - At least one UMD alternative computing major and why it fits the student's stated objective
+ - The admission pathway and any LEP status for the alternative
+ - MC course equivalencies and remaining prerequisite work
+ - A non-UMD option if the student's stated goal is specifically a CS degree and no UMD pathway is an acceptable academic fit
 
 ## MC planning
 
-Use the current MC Computer Science transfer-planning documents and confirm course equivalencies with UMD before choosing electives. The relevant MC courses and required sequence depend on the student’s catalog year and UMD pathway.
+Use the current MC Computer Science transfer-planning documents and confirm course equivalencies with UMD before recommending electives. The relevant MC courses and sequence depend on the student’s catalog year and UMD pathway.
 
  - [MC transfer advising](https://www.montgomerycollege.edu/academics/transfer/transfer-advisors.html)
  - [UMD transfer admissions](https://admissions.umd.edu/apply/transfer-applicants)
+ - [UMD computing majors overview](https://studentsuccess.umd.edu/computing-majors)
  - [[MC Computer Science AA]]
  - [[Transfer Planning]]
 

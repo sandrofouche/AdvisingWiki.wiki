@@ -1,0 +1,19 @@
+# Bowie State University
+
+Bowie State University is a Maryland public HBCU with an ABET-accredited B.S. in Computer Science and published transfer guides.
+
+## Official sources
+
+ - [Bowie State Computer Science](https://bowiestate.edu/academics/colleges/college-of-arts-and-sciences/departments/computer-science/)
+ - [Bowie State transfer admissions](https://bowiestate.edu/admissions-and-aid/undergraduate-admissions/transfer-admissions/)
+ - [Bowie State transfer partnerships](https://bowiestate.edu/admissions-and-aid/undergraduate-admissions/transfer-admissions/transfer-admissions-partnerships.php)
+ - [Bowie State transfer advising and registration](https://bowiestate.edu/about/administration-and-governance/division-of-academic-affairs/academic-advisement-center/transfer-advising-and-registration/index.php)
+
+## Advising implications
+
+ - Bowie State’s published transfer guidance identifies minimum transferable-credit and GPA thresholds and credit-transfer limits; verify the current term before advising.
+ - Computer Science students are assigned to faculty advising under Bowie State’s advising structure; coordinate when the plan requires major-specific review.
+ - Use ARTSYS and any current MC/Bowie transfer guide to map programming, mathematics, science, and general education courses.
+ - Check whether the student is pursuing the traditional CS degree or a related computing program.
+
+Last reviewed: July 2026

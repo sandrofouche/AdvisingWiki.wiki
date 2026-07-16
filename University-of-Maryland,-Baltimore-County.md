@@ -1,6 +1,6 @@
 # University of Maryland, Baltimore County
 
-UMBC Computer Science transfer applicants should review both university transfer admission and Computer Science major eligibility.
+For UMBC Computer Science advising, review both university transfer admission and Computer Science major eligibility. Do not treat university admission as automatic major admission.
 
 Official sources:
 
@@ -16,6 +16,6 @@ Official sources:
  - Transfer students must complete a minimum number of CMSC, CMPE, or ENEE credits at UMBC.
  - Confirm how each MC course transfers before assuming it satisfies a UMBC major requirement.
 
-Requirements, course equivalencies, and transfer deadlines can change. Ask UMBC and MC to review your specific transcript before finalizing the plan.
+Requirements, course equivalencies, and transfer deadlines can change. Refer transcript-specific questions to UMBC and MC before finalizing the advising plan.
 
 Last reviewed: July 2026
