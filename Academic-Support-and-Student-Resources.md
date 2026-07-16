@@ -20,8 +20,8 @@ When making a referral, provide the student with the office’s current contact 
 
 ## Related advisor references
 
- - [Placement and First Registration](https://github.com/sandrofouche/AdvisiingWiki/wiki/Placement-and-First-Registration) — first-programming readiness and early scheduling concerns
- - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisiingWiki/wiki/Course-Planning-and-Prerequisites) — workload, sequence, and CMSC 140/CMSC 226 guidance
- - [Advisor Quick Reference](https://github.com/sandrofouche/AdvisiingWiki/wiki/FAQ) — fast referral and escalation prompts
+ - [Placement and First Registration](https://github.com/sandrofouche/AdvisingWiki/wiki/Placement-and-First-Registration) — first-programming readiness and early scheduling concerns
+ - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites) — workload, sequence, and CMSC 140/CMSC 226 guidance
+ - [Advisor Quick Reference](https://github.com/sandrofouche/AdvisingWiki/wiki/FAQ) — fast referral and escalation prompts
 
 Last reviewed: July 2026

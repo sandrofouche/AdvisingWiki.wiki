@@ -38,6 +38,6 @@ If the course is not listed, do not assume that it will not transfer. Follow the
 
 The official transfer-credit evaluation after admission controls the student's degree audit. Update the plan when that evaluation differs from the preliminary database result.
 
-Continue with [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning) to record how a result applies to the student's intended major, and use [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison) to reach the destination-specific advisor pages.
+Continue with [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning) to record how a result applies to the student's intended major, and use [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Institutions-Comparison) to reach the destination-specific advisor pages.
 
 Last reviewed: July 2026

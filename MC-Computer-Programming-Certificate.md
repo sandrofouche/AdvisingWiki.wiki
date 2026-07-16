@@ -23,9 +23,9 @@ Use the certificate when a shorter, focused credential is a better fit for the s
 
 ## Related advisor references
 
- - [Choosing an MC Program or Credential](https://github.com/sandrofouche/AdvisiingWiki/wiki/Choosing-an-MC-Program-or-Credential)
- - [MC Programs and Credentials](https://github.com/sandrofouche/AdvisiingWiki/wiki/MC-Programs-and-Credentials)
- - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisiingWiki/wiki/Course-Planning-and-Prerequisites)
- - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning) when the certificate may become part of a transfer plan
+ - [Choosing an MC Program or Credential](https://github.com/sandrofouche/AdvisingWiki/wiki/Choosing-an-MC-Program-or-Credential)
+ - [MC Programs and Credentials](https://github.com/sandrofouche/AdvisingWiki/wiki/MC-Programs-and-Credentials)
+ - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites)
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning) when the certificate may become part of a transfer plan
 
 Last reviewed: July 2026

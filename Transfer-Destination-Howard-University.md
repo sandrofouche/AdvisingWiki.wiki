@@ -26,8 +26,8 @@ Howard does not provide a public course-equivalency search. Use [Howard Transfer
 
 ## Related advisor references
 
- - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
- - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
- - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Institutions-Comparison)
 
 Last reviewed: July 2026

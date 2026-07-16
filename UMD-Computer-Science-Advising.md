@@ -1,6 +1,6 @@
 # UMD Computer Science Advising
 
-Use this page only when the student’s target is the University of Maryland, College Park Computer Science major. For UMD Information Science, Computer Engineering, Information Systems, Immersive Media Design, or another computing major, return to [University of Maryland, College Park](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Destination-University-of-Maryland-College-Park) and evaluate that pathway separately.
+Use this page only when the student’s target is the University of Maryland, College Park Computer Science major. For UMD Information Science, Computer Engineering, Information Systems, Immersive Media Design, or another computing major, return to [University of Maryland, College Park](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Destination-University-of-Maryland-College-Park) and evaluate that pathway separately.
 
 ## MC planning priorities
 
@@ -35,8 +35,8 @@ UMD permits up to six transfer credits to count toward the ULC, subject to its r
 
 ## Related advisor references
 
- - [University of Maryland, College Park](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Destination-University-of-Maryland-College-Park)
- - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
- - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [University of Maryland, College Park](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Destination-University-of-Maryland-College-Park)
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Credit-Tools)
 
 Last reviewed: July 2026

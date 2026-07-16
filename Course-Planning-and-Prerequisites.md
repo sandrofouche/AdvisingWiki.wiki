@@ -60,6 +60,6 @@ Discuss the student's CMSC 140 grade, project performance, study habits, and con
 
 When the student has a likely destination, use electives strategically rather than filling them with whichever course is most convenient. Examples include MATH 284 for linear-algebra preparation, PSYC 100 for HCI or human-centered AI interests, a foreign-language course when the destination requires it, and a second lab-science course when the destination requires a sequence. Confirm the destination's equivalency and catalog year before treating any course as a guaranteed requirement match.
 
-See [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning) for the elective-selection workflow, [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisiingWiki/wiki/UMD-Computer-Science-Advising) for ULC planning, and the [UMBC destination page](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Destination-University-of-Maryland-Baltimore-County) for UMBC science and language sequencing.
+See [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning) for the elective-selection workflow, [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/UMD-Computer-Science-Advising) for ULC planning, and the [UMBC destination page](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Destination-University-of-Maryland-Baltimore-County) for UMBC science and language sequencing.
 
 Last reviewed: July 2026

@@ -44,6 +44,6 @@ Use the answers to propose two or three possible directions and let the student 
 
 See [[Choosing an MC Program or Credential]] for the broader credential decision and [[Transfer Planning]] for destination-specific verification.
 
-Use [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison) when the student names a bachelor's destination, and [Post-Baccalaureate and Master's Pathways](https://github.com/sandrofouche/AdvisiingWiki/wiki/Post-Baccalaureate-and-Masters-Pathways) when the student already holds a four-year degree.
+Use [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Institutions-Comparison) when the student names a bachelor's destination, and [Post-Baccalaureate and Master's Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Post-Baccalaureate-and-Masters-Pathways) when the student already holds a four-year degree.
 
 Last reviewed: July 2026

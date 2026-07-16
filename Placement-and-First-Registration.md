@@ -30,7 +30,7 @@ Use the advising conversation to distinguish a student who is new to programming
 
 For follow-up advising after CMSC 140, students who do not earn an A or B should seriously consider CMSC 226 before CMSC 203 to develop programming skill and independent problem-solving capacity. Map that interim course against the student's longer CS and mathematics sequence so the bridge supports, rather than obscures, the revised time-to-completion plan.
 
-For a student whose performance or circumstances suggest an academic-support need, make an early referral through [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisiingWiki/wiki/Academic-Support-and-Student-Resources) rather than waiting for a later sequence course to expose the same issue.
+For a student whose performance or circumstances suggest an academic-support need, make an early referral through [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources) rather than waiting for a later sequence course to expose the same issue.
 
 ## After registering
 

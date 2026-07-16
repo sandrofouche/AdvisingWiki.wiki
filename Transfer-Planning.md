@@ -34,10 +34,10 @@ Do not fill elective space merely because a course sounds useful for computing. 
 
 The first three categories usually deserve priority. The fourth may still be worthwhile, but its value should be described honestly and should not displace a known requirement.
 
-Keep destination-specific rules on the destination pages rather than generalizing from one institution to another. In particular, use [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisiingWiki/wiki/UMD-Computer-Science-Advising) for UMD CS, [University of Maryland, Baltimore County](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Destination-University-of-Maryland-Baltimore-County) for UMBC science and language planning, and [University of Maryland, College Park](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Destination-University-of-Maryland-College-Park) for UMD Information Science and other UMD computing majors.
+Keep destination-specific rules on the destination pages rather than generalizing from one institution to another. In particular, use [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/UMD-Computer-Science-Advising) for UMD CS, [University of Maryland, Baltimore County](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Destination-University-of-Maryland-Baltimore-County) for UMBC science and language planning, and [University of Maryland, College Park](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Destination-University-of-Maryland-College-Park) for UMD Information Science and other UMD computing majors.
 
 Record why an elective was selected: direct destination requirement, prerequisite for a destination requirement, MC degree/GEIR completion, or general preparation. This makes the plan explainable when the destination or student goal changes.
 
-Use [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison) for destination discovery and individual destination pages, and note the date each source was reviewed.
+Use [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Institutions-Comparison) for destination discovery and individual destination pages, and note the date each source was reviewed.
 
 Last reviewed: July 2026
