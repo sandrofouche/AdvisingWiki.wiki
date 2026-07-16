@@ -10,11 +10,25 @@ Use these tools to plan courses before transfer. They are evaluation aids, not g
 
 ## Destination tools
 
- - [UMD Transfer Credit Services](https://registrar.umd.edu/transfer-credit) and [UMD Transfer Course Database](https://app.transfercredit.umd.edu/) — search evaluated courses and review UMD's transfer-credit process. For Information Science specifically, use the [UMD InfoSci course database](https://app.transfercredit.umd.edu/display-inst-courses.html?instCode=52431A).
- - [UMBC transfer information for Computer Science](https://www.csee.umbc.edu/undergraduate/computer-science-bs/transfer-information/) — review transfer eligibility, math, foreign-language, science, and major requirements; use the UMBC catalog and advising resources for course-level decisions.
- - [Towson Transfer Evaluation System](https://www.towson.edu/admissions/undergrad/transfer/credit/transfer-evaluation-system.html) — search previously evaluated courses and follow the individual-course petition process when a course is not listed.
- - [UMGC transfer-credit estimator](https://www.umgc.edu/transfers-and-credits/estimate-your-credits) — unofficial estimate through Transferology; UMGC makes the official determination after admission and receipt of official transcripts.
- - [UMD Information Science benchmark and equivalency guidance](https://ischool.umd.edu/academics/bachelors-programs/bachelor-of-science-in-information-science-college-park/handbook-and-policies/) — use alongside the UMD database when planning INST benchmark equivalents such as MC CMSC 206 to INST 126.
+### Searchable equivalency tools
+
+ - **University of Maryland, College Park / UMD Information Science / UMD at USG:** [UMD Transfer Course Database](https://app.transfercredit.umd.edu/) and [MC-specific iSchool results](https://app.transfercredit.umd.edu/display-inst-courses.html?instCode=52431A). Use the [iSchool benchmark guidance](https://ischool.umd.edu/academics/bachelors-programs/bachelor-of-science-in-information-science-college-park/handbook-and-policies/) to determine whether a match also advances the major.
+ - **UMBC and UMBC at USG:** [UMBC Transfer Central](https://umbc.edu/admissions/undergraduate/transferring-coursework-to-umbc/) is the institutional planning/estimate tool; pair it with the [UMBC CS transfer requirements](https://www.csee.umbc.edu/undergraduate/computer-science-bs/transfer-information/).
+ - **Towson University:** [Transfer Evaluation System](https://www.towson.edu/admissions/undergrad/transfer/credit/transfer-evaluation-system.html) for previously evaluated courses.
+ - **Georgia Tech:** [Transfer Equivalency Table](https://oscar.gatech.edu/pls/bprod/wwtraneq.P_TranEq_Ltr), used with the [major-specific course requirements](https://admission.gatech.edu/transfer/course-requirements-major).
+ - **Virginia Tech:** [Transfer Equivalency Database](https://transferguide.registrar.vt.edu/), used with the [transfer roadmap](https://www.vt.edu/admissions/transfer/roadmaps.html).
+ - **Morgan State University:** [Bear TraP](https://www.morgan.edu/office-of-the-registrar/transfer-evaluation-and-articulation-services/transfer-credit-tools) for a prospective-student estimate, plus the [Morgan CS ARTSYS guide](https://artsys.usmd.edu/program_transfer_guides/3532?sender_university_id=1768).
+ - **UMGC:** [transfer-credit estimator](https://www.umgc.edu/transfers-and-credits/estimate-your-credits) through Transferology; UMGC makes the official determination after admission and receipt of official transcripts.
+
+### Official evaluation routes when no public course search is available
+
+ - **Bowie State:** [transfer-credit evaluation](https://bowiestate.edu/admissions-and-aid/undergraduate-admissions/transfer-admissions/evaluation-of-transfer-credits.php), with ARTSYS for preliminary Maryland planning.
+ - **Capitol Technology University:** [transfer-student evaluation process](https://www.captechu.edu/admissions-and-financial-aid/transfer-students).
+ - **Frostburg State:** [ARTSYS](https://artsys.usmd.edu/) and the current program-specific transfer agreement or transcript evaluation.
+ - **Howard University:** [Transfer Services and articulation process](https://howard.edu/registrar/transfer-credit-articulation-agreements); preliminary evaluations generally address general education, while technical courses need departmental review.
+ - **Salisbury University:** [ARTSYS CS guide](https://artsys.usmd.edu/program_transfer_guides/3505) and [Salisbury Transfer Credit](https://www.salisbury.edu/administration/academic-affairs/registrar/transfer-credit/index.aspx).
+ - **UMES:** [preliminary credit evaluation](https://wwwcp.umes.edu/admissions/transfer-students/) followed by the official transcript evaluation.
+ - **USG:** use the sponsoring university's tool—UMD or UMBC—not USG itself.
 
 ## How to use the results
 

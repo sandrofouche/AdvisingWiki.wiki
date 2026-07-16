@@ -18,6 +18,14 @@ Towson University is a Maryland public transfer destination with separate underg
  - Review the student’s remaining Towson Core, major prerequisites, minimum upper-level residency, and any track or concentration choice.
  - Treat the department’s transfer-equivalency request process as the escalation path for ambiguous courses.
 
+## MC course planning
+
+The destination degree drives the elective choice. For CS, map the programming sequence, data structures, Calculus I and II, linear algebra, and discrete mathematics in the [Towson curriculum](https://catalog.towson.edu/undergraduate/fisher-science-mathematics/computer-information-sciences/computer-science/). For IS or IT, map the introductory technology/programming course and the relevant business, data, networking, or database prerequisites before adding a second technical elective. The key advisor question is which Towson program the student actually intends to enter.
+
+## Transfer-credit tool
+
+Use the [Towson Transfer Evaluation System](https://www.towson.edu/admissions/undergrad/transfer/credit/transfer-evaluation-system.html) for previously evaluated MC courses, then use Towson's departmental review/request process for a course not listed or not applied to the intended major.
+
 Towson is a useful Maryland comparator because it offers multiple computing routes with different curricular emphasis and transfer implications.
 
 Last reviewed: July 2026

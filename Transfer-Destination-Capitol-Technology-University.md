@@ -15,4 +15,12 @@ Discuss Capitol Tech when a student wants a specialized technology environment, 
 
 Obtain a current transfer-credit evaluation and confirm the intended bachelor's program before selecting MC electives. Review total cost, modality, transfer-credit limits, program-specific prerequisites, and the difference between a specialized technology curriculum and a traditional university Computer Science curriculum.
 
+## MC course planning
+
+Plan from the intended Capitol degree, not from the institution name alone. For a traditional Computer Science path, evaluate the MC programming sequence, Calculus I and II, English composition, and a laboratory science first; Capitol's published community-college pathways use those areas as lower-level preparation. For cybersecurity or another specialized program, determine whether a networking, security, or systems course advances the selected degree before using a free elective.
+
+## Transfer-credit tool
+
+Capitol does not publish a public, searchable MC course-equivalency table. Use [Capitol's transfer-student evaluation route](https://www.captechu.edu/admissions-and-financial-aid/transfer-students) and retain syllabi for technical courses whose placement could affect the major.
+
 Last reviewed: July 2026

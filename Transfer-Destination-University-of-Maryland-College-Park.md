@@ -58,4 +58,14 @@ Use the current MC Computer Science transfer-planning documents and confirm cour
  - [[MC Computer Science AA]]
  - [[Transfer Planning]]
 
+### Destination-sensitive elective choices
+
+ - **UMD Computer Science:** map the applicable CS gateway requirements first. MATH 284 is a strong course to evaluate for students considering a mathematics-intensive CS path, but it must be checked in the [UMD Transfer Course Database](https://app.transfercredit.umd.edu/) and against the student's catalog year. For the Upper-Level Concentration, do not use free-elective space on the assumption that all transfer credit will apply: UMD limits transfer credit usable in the ULC, so first identify the intended non-CS field and its prerequisites.
+ - **UMD Information Science:** the iSchool's benchmark preparation includes college mathematics, PSYC 100, statistics, INST 126, and INST 201. For the Shady Grove pathway, use the current equivalency database to evaluate MC mathematics, psychology/statistics, and CMSC 206 for INST 126 before advising an additional elective.
+ - **Other UMD computing majors:** check the specific program's LEP or direct-admission requirements before treating psychology, linear algebra, business, design, or science courses as strategic electives. A course useful for Information Science may not advance Computer Engineering, Information Systems, or Immersive Media Design.
+
+### Transfer-credit tool
+
+Use the [UMD Transfer Course Database](https://app.transfercredit.umd.edu/) for course-level results and the [UMD Information Science MC results](https://app.transfercredit.umd.edu/display-inst-courses.html?instCode=52431A) for iSchool planning. The database result must still be interpreted against the destination major, benchmark rules, and the student's catalog year.
+
 Last reviewed: July 2026

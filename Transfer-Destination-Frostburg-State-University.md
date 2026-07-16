@@ -17,4 +17,12 @@ Frostburg State University is a Maryland public transfer destination offering Co
  - Review maximum transferable credits, major-level requirements, science and mathematics expectations, and likely time to completion.
  - Frostburg’s transfer process is generally rolling for spring and fall, but advisors should verify the current term and program deadlines.
 
+## MC course planning
+
+For the Computer Science B.S., give priority to the programming sequence, Calculus I, discrete mathematics, data structures, and a laboratory science. Frostburg's current CS plan also uses additional mathematics and science/general-education work; use the intended Frostburg degree (CS, CIS, IT, or cybersecurity) to decide whether MATH 284 or an applied technology elective is the better next course.
+
+## Transfer-credit tool
+
+Use [ARTSYS](https://artsys.usmd.edu/) and Frostburg's current program-specific transfer agreement when one exists. For a course absent from those sources, request Frostburg's transcript evaluation rather than treating a similar course title as an equivalency.
+
 Last reviewed: July 2026

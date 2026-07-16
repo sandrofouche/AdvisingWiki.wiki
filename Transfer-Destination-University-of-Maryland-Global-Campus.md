@@ -21,4 +21,12 @@ UMGC is a public, primarily online and flexible transfer destination. Use this p
 
 Use the MC degree audit and the current UMGC program requirements together. Preserve the student’s completed MC coursework and avoid unnecessary additional MC credits when the destination can confirm a cleaner route.
 
+## MC course planning
+
+The crucial choice is the UMGC major: Computer Science has a different lower-division foundation from Software Development and Security, Information Technology, or Cybersecurity. Use the program plan and the transfer estimate to identify remaining general education and major foundations, then avoid taking additional MC courses that will arrive only as surplus electives. For a student targeting the CS degree, prioritize documented mathematics/programming matches over an unfocused collection of technology certificates.
+
+## Transfer-credit tool
+
+Use UMGC's [transfer-credit estimator](https://www.umgc.edu/transfers-and-credits/estimate-your-credits) for a preliminary estimate; it uses Transferology and is not the official degree evaluation. UMGC's transcript evaluation after admission remains the source of record.
+
 Last reviewed: July 2026

@@ -7,6 +7,7 @@ Official sources:
  - [UMBC Computer Science transfer information](https://www.csee.umbc.edu/undergraduate/computer-science-bs/transfer-information/)
  - [UMBC Computer Science program of study](https://userpages.cs.umbc.edu/ugrad/cmsc/index.shtml)
  - [UMBC transfer admission](https://admissions.umbc.edu/transfer/)
+ - [UMBC Transfer Central and course-planning resources](https://umbc.edu/admissions/undergraduate/transferring-coursework-to-umbc/)
 
 ## Key advising points
 
@@ -17,5 +18,13 @@ Official sources:
  - Confirm how each MC course transfers before assuming it satisfies a UMBC major requirement.
 
 Requirements, course equivalencies, and transfer deadlines can change. Refer transcript-specific questions to UMBC and MC before finalizing the advising plan.
+
+## MC course planning
+
+For UMBC CS, map the programming sequence, discrete structures, and Calculus I and II before elective work. For the UMBC-Shady Grove option, the published preparation is more specific: CS I and II require a B or better; discrete structures and Calculus I/II require a C or better; linear algebra, two natural-science courses with at least one lab, composition, GEIR work, and 201-level world language are strongly recommended. MATH 284 has a clear planning value here, but each MC equivalency still needs confirmation.
+
+## Transfer-credit tool
+
+Use [UMBC Transfer Central](https://umbc.edu/admissions/undergraduate/transferring-coursework-to-umbc/) for an estimate and planning discussion, plus the [CS transfer page](https://www.csee.umbc.edu/undergraduate/computer-science-bs/transfer-information/) for major rules. For Shady Grove, use the [program's pre-transfer guidance](https://shadygrove.umbc.edu/program/computer-science/) because some upper-level offerings depend on prerequisites completed before transfer.
 
 Last reviewed: July 2026

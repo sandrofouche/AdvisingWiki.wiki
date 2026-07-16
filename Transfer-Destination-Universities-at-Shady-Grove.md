@@ -18,6 +18,17 @@ The Universities at Shady Grove (USG) is a regional campus and transfer center, 
  - For UMD Information Science at Shady Grove, review the benchmark courses, credit total, cohort deadlines, and program-specific admission criteria.
  - Use USG pathway coaches and the sponsoring university’s pre-transfer advising when the plan is unclear.
 
+## MC course planning
+
+Plan separately for the sponsoring program:
+
+ - **UMBC Computer Science at USG:** complete Computer Science I and II with the required grades, discrete structures, Calculus I and II, and—when possible—MATH 284, a laboratory-science sequence, composition, and the language/GEIR work that is difficult to complete at the upper-level campus.
+ - **UMD Information Science at USG:** check the current UMD database for the benchmark sequence. The published USG curriculum identifies preparation in college mathematics, psychology, statistics, and INST 126; MC CMSC 206 should be checked as the current INST 126 equivalent before it is recommended, rather than presumed from the course title.
+
+## Transfer-credit tools
+
+USG has no independent course-equivalency database. Use the [UMBC transfer-planning resources](https://umbc.edu/admissions/undergraduate/transferring-coursework-to-umbc/) for UMBC programs and the [UMD Transfer Course Database](https://app.transfercredit.umd.edu/) for UMD programs, then obtain sponsor-specific pre-transfer advising.
+
 ## Satellite-campus quality and student-experience review
 
 Do not present USG only as a shorter commute or a guaranteed improvement in convenience. A student should understand how the regional-campus model may differ from attending the sponsoring university's main campus.

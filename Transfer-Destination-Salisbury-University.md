@@ -16,4 +16,12 @@ Salisbury University is a Maryland public institution with Computer Science offe
  - Review the published transfer-credit limits, residency expectations, and Computer Science upper-level requirements.
  - Use ARTSYS and the current Salisbury catalog to distinguish direct course equivalency from elective credit.
 
+## MC course planning
+
+For a Salisbury CS plan, first map the introductory programming sequence, calculus preparation, and discrete mathematics; Salisbury identifies discrete mathematics as a CS requirement and its prerequisite mathematics matters. Use the CS guide to decide whether a data-structures course or a science/GEIR course will produce more progress. Do not assume that an associate degree removes major prerequisites.
+
+## Transfer-credit tool
+
+Use the [Salisbury CS guide in ARTSYS](https://artsys.usmd.edu/program_transfer_guides/3505) for Maryland course and program planning, then verify uncertain results through [Salisbury Transfer Credit](https://www.salisbury.edu/administration/academic-affairs/registrar/transfer-credit/index.aspx). Salisbury does not publish a separate MC course-search table.
+
 Last reviewed: July 2026
