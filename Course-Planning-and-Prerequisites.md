@@ -40,6 +40,22 @@ Programming courses require regular practice outside class. Avoid recommending s
 
 Do not assume that taking a course early is always better. A course taken after its prerequisite knowledge is secure may reduce the risk of repeating it and delaying later courses.
 
+### First programming course: advisor judgment
+
+CMSC 140 can require a serious time commitment because students are learning both programming and the habits needed to complete programming projects. Do not treat a full 15-plus-credit schedule as the default just because it appears to keep the student “on time.” For a student new to the discipline, a 12-to-14-credit first term may provide the reserve needed to adapt to the workload.
+
+Consider CMSC 110 (Computer Concepts) or CMSC 100 (Fundamentals of Computer Programming) before CMSC 140 when a student has little or no exposure to computing as a discipline and would benefit from a lower-stakes introduction. These are preparation options, not automatic detours from the CS path.
+
+The more important readiness question is analytical thinking. A student with demonstrated advanced analytical habits can often manage a fuller load, even with limited programming experience. A student who lacks basic analytical skills is likely to struggle in the programming sequence regardless of a lighter schedule or fewer outside obligations; make a support referral and discuss an appropriate entry point rather than relying on credit-load reduction alone.
+
+When discussing workload, explain the genuine tradeoff: delaying mathematics or CS indiscriminately can create later bottlenecks because those sequences tend to escalate together. Build reserve into the first schedule where appropriate, but map the next terms before deferring a foundational course.
+
+### After CMSC 140: readiness for the next programming course
+
+Students who complete CMSC 140 without an A or B should seriously consider CMSC 226 as an interim programming course before attempting CMSC 203. Use this as a skill-building recommendation, not a penalty: the goal is to strengthen programming fluency and problem-solving habits before the next course raises the technical demand.
+
+Discuss the student's CMSC 140 grade, project performance, study habits, and confidence with independent programming work. A student may still need tutoring or a different support plan, but moving directly into CMSC 203 after a weak CMSC 140 outcome should be an intentional decision with a clear rationale.
+
 ## Electives should preserve options
 
 When the student has a likely destination, use electives strategically rather than filling them with whichever course is most convenient. Examples include MATH 284 for linear-algebra preparation, PSYC 100 for HCI or human-centered AI interests, a foreign-language course when the destination requires it, and a second lab-science course when the destination requires a sequence. Confirm the destination's equivalency and catalog year before treating any course as a guaranteed requirement match.

@@ -20,6 +20,16 @@ Do not use the legacy placement sheet supplied with this wiki request as a curre
  - Drop, withdrawal, payment, and refund deadlines
  - Any placement, repeat, academic-standing, or accessibility concern
 
+## First-programming scheduling check
+
+For a student considering CMSC 140, discuss the project workload and the student's analytical preparation—not only placement and total credits. Students who are new to computing as a discipline may benefit from CMSC 110 (Computer Concepts) or CMSC 100 (Fundamentals of Computer Programming) as an on-ramp.
+
+Avoid presenting a 15-plus-credit first term as the only way to remain on track. A 12-to-14-credit load can be a prudent first-term plan while the student learns the demands of programming projects. At the same time, do not defer mathematics or CS courses without mapping the next terms, since the two sequences can create a shared bottleneck later.
+
+Use the advising conversation to distinguish a student who is new to programming but demonstrates strong analytical thinking from a student who needs foundational analytical support. The latter may need both an entry-course adjustment and an early support referral.
+
+For follow-up advising after CMSC 140, students who do not earn an A or B should seriously consider CMSC 226 before CMSC 203 to develop programming skill and independent problem-solving capacity. Map that interim course against the student's longer CS and mathematics sequence so the bridge supports, rather than obscures, the revised time-to-completion plan.
+
 ## After registering
 
  - Confirm the course appears in the student’s MyMC schedule.
