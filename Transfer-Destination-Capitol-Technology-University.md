@@ -23,4 +23,10 @@ Plan from the intended Capitol degree, not from the institution name alone. For 
 
 Capitol does not publish a public, searchable MC course-equivalency table. Use [Capitol's transfer-student evaluation route](https://www.captechu.edu/admissions-and-financial-aid/transfer-students) and retain syllabi for technical courses whose placement could affect the major.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

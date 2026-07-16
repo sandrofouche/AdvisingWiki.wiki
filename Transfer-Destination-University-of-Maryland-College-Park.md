@@ -68,4 +68,10 @@ Use the current MC Computer Science transfer-planning documents and confirm cour
 
 Use the [UMD Transfer Course Database](https://app.transfercredit.umd.edu/) for course-level results and the [UMD Information Science MC results](https://app.transfercredit.umd.edu/display-inst-courses.html?instCode=52431A) for iSchool planning. The database result must still be interpreted against the destination major, benchmark rules, and the student's catalog year.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

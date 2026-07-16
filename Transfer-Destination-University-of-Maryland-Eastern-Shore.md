@@ -24,4 +24,10 @@ UMES offers Computer Science, Computer Science with a business focus, and Electr
 
 UMES offers a [preliminary credit evaluation](https://wwwcp.umes.edu/admissions/transfer-students/) for prospective transfers and completes the official evaluation from official transcripts. No public searchable UMES course-equivalency database was located; use the preliminary evaluation before recommending an MC course solely for UMES.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

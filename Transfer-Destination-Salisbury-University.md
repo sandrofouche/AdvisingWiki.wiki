@@ -24,4 +24,10 @@ For a Salisbury CS plan, first map the introductory programming sequence, calcul
 
 Use the [Salisbury CS guide in ARTSYS](https://artsys.usmd.edu/program_transfer_guides/3505) for Maryland course and program planning, then verify uncertain results through [Salisbury Transfer Credit](https://www.salisbury.edu/administration/academic-affairs/registrar/transfer-credit/index.aspx). Salisbury does not publish a separate MC course-search table.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

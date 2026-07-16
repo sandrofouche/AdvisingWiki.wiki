@@ -24,4 +24,10 @@ Use Howard's current BSCS scheme to identify the next lower-level requirement, w
 
 Howard does not provide a public course-equivalency search. Use [Howard Transfer Services](https://howard.edu/registrar/transfer-credit-articulation-agreements) for a preliminary general-education review and the official transcript/departmental review for major courses. A comparable course title is not sufficient for a CS-major determination.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

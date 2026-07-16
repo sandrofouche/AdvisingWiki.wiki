@@ -21,4 +21,11 @@ The Java Developer Certificate is a Java-focused certificate within MC’s Compu
 
 The certificate can be appropriate for a focused programming goal, but it is not a substitute for a broad transfer curriculum. Reassess if the student’s plan expands to a bachelor’s degree in Computer Science, Computer Engineering, Information Science, or a related field.
 
+## Related advisor references
+
+ - [Choosing an MC Program or Credential](https://github.com/sandrofouche/AdvisiingWiki/wiki/Choosing-an-MC-Program-or-Credential)
+ - [MC Programs and Credentials](https://github.com/sandrofouche/AdvisiingWiki/wiki/MC-Programs-and-Credentials)
+ - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisiingWiki/wiki/Course-Planning-and-Prerequisites)
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning) when a student may apply Java coursework toward a destination plan
+
 Last reviewed: July 2026

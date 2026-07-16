@@ -46,4 +46,10 @@ The goal is not to assume that a satellite campus offers lower-quality instructi
 
 USG can be a strong local alternative to College Park or Baltimore, but the advisor must distinguish campus convenience from the academic rules of the degree-granting university.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

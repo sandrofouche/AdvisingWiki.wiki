@@ -29,4 +29,10 @@ The crucial choice is the UMGC major: Computer Science has a different lower-div
 
 Use UMGC's [transfer-credit estimator](https://www.umgc.edu/transfers-and-credits/estimate-your-credits) for a preliminary estimate; it uses Transferology and is not the official degree evaluation. UMGC's transcript evaluation after admission remains the source of record.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

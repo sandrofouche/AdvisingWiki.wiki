@@ -28,4 +28,10 @@ Use the [Towson Transfer Evaluation System](https://www.towson.edu/admissions/un
 
 Towson is a useful Maryland comparator because it offers multiple computing routes with different curricular emphasis and transfer implications.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

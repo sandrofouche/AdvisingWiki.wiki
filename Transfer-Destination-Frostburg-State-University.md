@@ -25,4 +25,10 @@ For the Computer Science B.S., give priority to the programming sequence, Calcul
 
 Use [ARTSYS](https://artsys.usmd.edu/) and Frostburg's current program-specific transfer agreement when one exists. For a course absent from those sources, request Frostburg's transcript evaluation rather than treating a similar course title as an equivalency.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

@@ -25,4 +25,10 @@ For the B.S. in Computer Science, start by mapping the introductory programming 
 
 ARTSYS is the preliminary Maryland-wide tool. For courses or requirements not clearly shown there, use [Bowie's transfer-credit evaluation process](https://bowiestate.edu/admissions-and-aid/undergraduate-admissions/transfer-admissions/evaluation-of-transfer-credits.php); no separate public Bowie course-search database was located.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

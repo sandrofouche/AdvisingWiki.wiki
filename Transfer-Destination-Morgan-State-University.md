@@ -25,4 +25,10 @@ Morgan's CS sequence makes the lower-division core unusually clear: introductory
 
 Use the [Morgan CS guide in ARTSYS](https://artsys.usmd.edu/program_transfer_guides/3532?sender_university_id=1768) for program planning and [Bear TraP](https://www.morgan.edu/office-of-the-registrar/transfer-evaluation-and-articulation-services/transfer-credit-tools) for a prospective-student estimate. Morgan's official evaluation controls the degree audit.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

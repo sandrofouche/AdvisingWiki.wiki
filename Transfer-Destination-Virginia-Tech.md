@@ -26,4 +26,10 @@ Use the current CS transfer roadmap as the source of the required, strongly reco
 
 Use the [Virginia Tech Transfer Equivalency Database](https://transferguide.registrar.vt.edu/) with the [CS transfer roadmap](https://www.vt.edu/admissions/transfer/roadmaps.html). The database includes courses previously evaluated from non-VCCS institutions; if MC does not appear for a course, compare the official course descriptions and seek Virginia Tech guidance rather than promising transfer credit.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

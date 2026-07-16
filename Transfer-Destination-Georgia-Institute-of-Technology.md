@@ -32,4 +32,10 @@ For Georgia Tech Computer Science, use the current major-requirements chart as t
 
 Use the [Georgia Tech Transfer Equivalency Table](https://oscar.gatech.edu/pls/bprod/wwtraneq.P_TranEq_Ltr) with the [major-specific requirements chart](https://admission.gatech.edu/transfer/course-requirements-major). If an MC course is not listed, it may require review after an admission offer; retain the syllabus and representative assignments for technical coursework.
 
+## Related advisor references
+
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning)
+ - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Credit-Tools)
+ - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Institutions-Comparison)
+
 Last reviewed: July 2026

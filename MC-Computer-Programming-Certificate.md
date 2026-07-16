@@ -21,4 +21,11 @@ The Computer Programming Certificate is a shorter, programming-focused credentia
 
 Use the certificate when a shorter, focused credential is a better fit for the student’s current objective or capacity. Revisit the plan if the student’s goal changes to transfer or a bachelor’s degree requiring calculus, discrete mathematics, laboratory science, or a broader general education sequence.
 
+## Related advisor references
+
+ - [Choosing an MC Program or Credential](https://github.com/sandrofouche/AdvisiingWiki/wiki/Choosing-an-MC-Program-or-Credential)
+ - [MC Programs and Credentials](https://github.com/sandrofouche/AdvisiingWiki/wiki/MC-Programs-and-Credentials)
+ - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisiingWiki/wiki/Course-Planning-and-Prerequisites)
+ - [Transfer Planning](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Planning) when the certificate may become part of a transfer plan
+
 Last reviewed: July 2026

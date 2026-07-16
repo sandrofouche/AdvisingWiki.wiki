@@ -18,4 +18,10 @@ Use this page to identify referral options. Match the referral to the advising c
 
 When making a referral, provide the student with the office’s current contact method and explain what information they should bring. Do not send passwords or unnecessary sensitive financial or health information by email.
 
+## Related advisor references
+
+ - [Placement and First Registration](https://github.com/sandrofouche/AdvisiingWiki/wiki/Placement-and-First-Registration) — first-programming readiness and early scheduling concerns
+ - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisiingWiki/wiki/Course-Planning-and-Prerequisites) — workload, sequence, and CMSC 140/CMSC 226 guidance
+ - [Advisor Quick Reference](https://github.com/sandrofouche/AdvisiingWiki/wiki/FAQ) — fast referral and escalation prompts
+
 Last reviewed: July 2026
