@@ -52,15 +52,17 @@ Before the student applies, document:
 
 Use the current MC Computer Science transfer-planning documents and confirm course equivalencies with UMD before recommending electives. The relevant MC courses and sequence depend on the student’s catalog year and UMD pathway.
 
+For the CS-major-specific plan, including the Upper-Level Concentration, use [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisiingWiki/wiki/UMD-Computer-Science-Advising). Keep that discussion distinct from UMD Information Science, Business Information Systems, engineering, and other computing pathways.
+
  - [MC transfer advising](https://www.montgomerycollege.edu/academics/transfer/transfer-advisors.html)
  - [UMD transfer admissions](https://admissions.umd.edu/apply/transfer-applicants)
  - [UMD computing majors overview](https://studentsuccess.umd.edu/computing-majors)
  - [[MC Computer Science AA]]
  - [[Transfer Planning]]
 
-### Destination-sensitive elective choices
+### Pathway-specific MC planning
 
- - **UMD Computer Science:** map the applicable CS gateway requirements first. MATH 284 is a strong course to evaluate for students considering a mathematics-intensive CS path, but it must be checked in the [UMD Transfer Course Database](https://app.transfercredit.umd.edu/) and against the student's catalog year. For the Upper-Level Concentration, do not use free-elective space on the assumption that all transfer credit will apply: UMD limits transfer credit usable in the ULC, so first identify the intended non-CS field and its prerequisites.
+ - **UMD Computer Science:** use the dedicated [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisiingWiki/wiki/UMD-Computer-Science-Advising) page. Do not apply the science or foreign-language expectations of another destination to UMD CS; outside the student’s chosen ULC, those choices should be driven by the MC degree and the student's own plan.
  - **UMD Information Science:** the iSchool's benchmark preparation includes college mathematics, PSYC 100, statistics, INST 126, and INST 201. For the Shady Grove pathway, use the current equivalency database to evaluate MC mathematics, psychology/statistics, and CMSC 206 for INST 126 before advising an additional elective.
  - **Other UMD computing majors:** check the specific program's LEP or direct-admission requirements before treating psychology, linear algebra, business, design, or science courses as strategic electives. A course useful for Information Science may not advance Computer Engineering, Information Systems, or Immersive Media Design.
 

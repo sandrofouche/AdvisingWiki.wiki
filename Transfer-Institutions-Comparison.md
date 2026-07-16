@@ -6,6 +6,14 @@ Use the qualitative descriptions to introduce a destination, then compare the st
 
 Destination pages use the `Transfer-Destination-` filename prefix so they remain grouped together in the wiki's page list while retaining readable display names in links.
 
+## Research-informed destination discovery
+
+Use [CSRankings](https://csrankings.org/) when a student asks about additional four-year Computer Science destinations or wants to explore research strengths by area. Advisors can filter by country/region, research area, and time period, then use the results to generate institutions for further review.
+
+CSRankings measures faculty publication activity at selected research conferences. It is a research-activity signal, not an undergraduate transfer-quality or student-outcomes ranking. Do not use it by itself to recommend a destination.
+
+For every institution identified through CSRankings, review transfer and major admission, MC course equivalencies, cost, location, completion time, undergraduate opportunities, and the current catalog. For methodology and limitations, see the [CSRankings FAQ](https://csrankings.org/faq). Record the date and filters used when the tool materially informs an advising recommendation.
+
 | Institution | Why discuss this destination with a student? | Wiki page |
 | --- | --- | --- |
 | University of Maryland, College Park | The default local destination and the institution most likely to be named as the student's only goal. Use the strong UMD brand and breadth of computing majors to discuss both an ambitious CS application and realistic alternatives. | [University of Maryland, College Park](https://github.com/sandrofouche/AdvisiingWiki/wiki/Transfer-Destination-University-of-Maryland-College-Park) |
@@ -27,7 +35,7 @@ Destination pages use the `Transfer-Destination-` filename prefix so they remain
 
 Students may name MIT, Harvard, or Yale because those institutions are highly visible, without knowing that Carnegie Mellon and Stanford are also major computing destinations. Treat these names as an opportunity to clarify the student's academic objective and broaden destination awareness, not as evidence that the student understands the transfer process or that the institution is a realistic pathway.
 
-When a student names one of these institutions, add comparable computing destinations such as [Carnegie Mellon](https://www.cs.cmu.edu/), [Stanford](https://cs.stanford.edu/), and [Georgia Tech](https://www.cc.gatech.edu/), then use [CSRankings](https://csrankings.org/) for research-area discovery. For every national reach destination, verify whether transfer admission, major admission, prerequisite timing, credit limits, and affordability make the pathway viable. Do not imply that name recognition alone makes a destination the best choice.
+When a student names one of these institutions, add comparable computing destinations such as [Carnegie Mellon](https://www.cs.cmu.edu/), [Stanford](https://cs.stanford.edu/), and [Georgia Tech](https://www.cc.gatech.edu/), then use the research-informed discovery process above. For every national reach destination, verify whether transfer admission, major admission, prerequisite timing, credit limits, and affordability make the pathway viable. Do not imply that name recognition alone makes a destination the best choice.
 
 The Maryland comparator set is intended to give advisors a practical range of public options: research-intensive, regional, HBCU, online, and upper-level transfer pathways. Add other institutions when there is a recurring advising need or a current articulation relationship.
 
