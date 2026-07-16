@@ -12,7 +12,7 @@ Ask:
  - Does the student want to build software and analyze computation, or design and manage information systems for people and organizations?
  - Is the student targeting a specific transfer major or employer requirement?
  - Does the student need a broad academic foundation, or a short sequence focused on programming or Java?
- - Does the student already hold a bachelor's degree or higher? If so, review [[Post-Baccalaureate and Master's Pathways]] before defaulting to an associate degree.
+ - Does the student already hold a bachelor's degree or higher? If so, review [Post-Baccalaureate and Master's Pathways](https://github.com/sandrofouche/AdvisiingWiki/wiki/Post-Baccalaureate-and-Masters-Pathways) before defaulting to an associate degree.
 
 ## Computer Science and Information Sciences and Systems
 
@@ -33,7 +33,7 @@ Use the destination's lower-level requirements to confirm the fit. A student who
 
 An AA provides a broader academic package: general education, mathematics, programming, electives, and a structured credential. It is usually the stronger starting point when the student intends to transfer to a bachelor's degree and needs substantial lower-division preparation.
 
-An AA is not automatically the correct choice for a student who already holds a bachelor's degree, wants only a few prerequisites, or needs a short employment-oriented skill sequence. Use [[Post-Baccalaureate and Master's Pathways]] and the destination's requirements in those cases.
+An AA is not automatically the correct choice for a student who already holds a bachelor's degree, wants only a few prerequisites, or needs a short employment-oriented skill sequence. Use [Post-Baccalaureate and Master's Pathways](https://github.com/sandrofouche/AdvisiingWiki/wiki/Post-Baccalaureate-and-Masters-Pathways) and the destination's requirements in those cases.
 
 ### Certificate
 

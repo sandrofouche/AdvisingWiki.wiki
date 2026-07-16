@@ -32,6 +32,6 @@ Use these prompts during an advising appointment or intake review. Select only t
  - Destination requirements or transfer-program links
  - Agreed next action, responsible person, and deadline
 
-Next advisor reference: [[Advising Roadmap|Advisor Roadmap]] or [[New MC CS students|New Student Advising Checklist]].
+Next advisor reference: [Advisor Roadmap](https://github.com/sandrofouche/AdvisiingWiki/wiki/Advising-Roadmap) or [New Student Advising Checklist](https://github.com/sandrofouche/AdvisiingWiki/wiki/New-MC-CS-students).
 
 Last reviewed: July 2026

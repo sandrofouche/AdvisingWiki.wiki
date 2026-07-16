@@ -8,7 +8,7 @@ Use [[Getting Started]] to identify catalog year, declared program, current cred
 
 ## 2. Verify the starting point
 
-For a new or returning student, use [[New MC CS students|New Students: First Steps]] and [[Placement and First Registration]]. Verify admissions status, MyMC activation, placement, prior credit, holds, and orientation requirements.
+For a new or returning student, use [New Students: First Steps](https://github.com/sandrofouche/AdvisiingWiki/wiki/New-MC-CS-students) and [[Placement and First Registration]]. Verify admissions status, MyMC activation, placement, prior credit, holds, and orientation requirements.
 
 ## 3. Build and audit the MC plan
 
@@ -16,7 +16,7 @@ Review [[MC Computer Science AA]] and [[Course Planning and Prerequisites]]. Che
 
 If the student's objective is still broad, use [[Choosing an MC Program or Credential]] before selecting the concentration or credential. Clarify the difference between Computer Science, Information Sciences and Systems, associate degrees, and certificates.
 
-If the student already holds a bachelor's degree or higher, review [[Post-Baccalaureate and Master's Pathways]] before defaulting to an associate-degree plan. Determine whether focused prerequisite coursework or a graduate pathway better matches the student's objective.
+If the student already holds a bachelor's degree or higher, review [Post-Baccalaureate and Master's Pathways](https://github.com/sandrofouche/AdvisiingWiki/wiki/Post-Baccalaureate-and-Masters-Pathways) before defaulting to an associate-degree plan. Determine whether focused prerequisite coursework or a graduate pathway better matches the student's objective.
 
 ## 4. Check the plan against the destination
 
