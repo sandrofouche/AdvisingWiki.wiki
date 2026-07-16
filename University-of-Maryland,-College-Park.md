@@ -33,7 +33,7 @@ Do not describe these majors as consolation options. Compare the curriculum, adm
 The [UMD LEP portal](https://lep.umd.edu/) should be checked for every proposed alternative. Examples relevant to computing advising include:
 
  - Computer Engineering and other engineering majors: review the engineering LEP requirements and gateway sequence.
- - Information Science and other Smith School of Business majors: the Business LEP includes Information Systems and has its own gateway courses, credit threshold, GPA standard, and competitive review.
+ - Information Systems and other Smith School of Business majors: the Business LEP includes Information Systems and has its own gateway courses, credit threshold, GPA standard, and competitive review. Information Science is a separate iSchool program and should not be evaluated under the Smith Business LEP.
  - Immersive Media Design — Computing: review the applicable LEP rules and distinguish the Computing track from the Emerging Creatives track.
 
 Meeting gateway requirements does not guarantee admission when the program uses selective or space-available review. An alternative should be presented as a viable pathway only after its own admission requirements and fit have been evaluated.
