@@ -7,6 +7,7 @@ Use this section for reference pages that apply to every advising conversation, 
  - [Advisor Quick Reference](https://github.com/sandrofouche/AdvisingWiki/wiki/FAQ) — common advising questions and the appropriate detailed reference
  - [Department Contacts and Forms](https://github.com/sandrofouche/AdvisingWiki/wiki/Department-Contacts-and-Forms) — department contact channels, advising Zoom, and commonly used forms
  - [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources) — referral points for academic, accessibility, financial, career, and related support
+ - [Advisor Referral and Escalation Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation) — route urgent, sensitive, conduct, accommodations, and other non-routine concerns to the appropriate MC process
 
 ## How to use this section
 

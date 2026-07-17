@@ -8,7 +8,7 @@ Use this checklist when advising a student who is new to Montgomery College or b
 2. Confirm MyMC activation, M number, MC email, orientation, and registration holds.
 3. Review the [MC Course Placement Guides](https://www.montgomerycollege.edu/admissions-registration/course-placement-guides.html).
 4. Review [Math Placement](https://www.montgomerycollege.edu/academics/stem-and-health-sciences/mathematics-statistics-data-science/math-guided-placement.html) and ALEKS status when applicable.
-5. Review [English Placement](https://survey.alchemer.com/s3/8795000/English-Guided-Placement), or confirm an alternate placement method.
+5. Review the current [MC English and Reading placement information](https://www.montgomerycollege.edu/academics/liberal-arts-and-education/english-and-reading/index.html#cust-04-collapse-d13e587-1-content), or confirm an alternate placement method.
 6. Request or review prior college, exam, military, and other credit.
 
 ## Before recommending courses

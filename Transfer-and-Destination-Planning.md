@@ -3,6 +3,8 @@
 Use this section after a student identifies transfer as an objective or names one or more potential four-year destinations.
 
  - [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning) — advising workflow, institutional questions, and elective-selection method
+ - [Transfer Application Timeline: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline) — preliminary application-cycle checkpoints and document planning
+ - [Destination Planning Grid: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Destination-Planning-Grid) — preliminary student/destination/major planning record
  - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Credit-Tools) — ARTSYS, equivalency databases, and official evaluation routes
  - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Institutions-Comparison) — destination landing page, Maryland comparator set, and CSRankings-informed discovery
  - [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/UMD-Computer-Science-Advising) — UMD CS LEP, lower-level planning, and Upper-Level Concentration guidance

@@ -9,6 +9,7 @@
    - [Advisor Quick Reference](https://github.com/sandrofouche/AdvisingWiki/wiki/FAQ)
    - [Contacts and Forms](https://github.com/sandrofouche/AdvisingWiki/wiki/Department-Contacts-and-Forms)
    - [Academic Support](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources)
+   - [Referral and Escalation](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation)
 
 ### Prospective and New
 
@@ -23,10 +24,12 @@
    - [Program or Credential Choice](https://github.com/sandrofouche/AdvisingWiki/wiki/Choosing-an-MC-Program-or-Credential)
    - [MC Programs and Credentials](https://github.com/sandrofouche/AdvisingWiki/wiki/MC-Programs-and-Credentials)
    - [Course Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites)
+   - [Academic Progress and Graduation](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Progress-Exceptions-and-Graduation)
    - [Cybersecurity and AI](https://github.com/sandrofouche/AdvisingWiki/wiki/Cybersecurity-and-AI-Advising)
    - [Career Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising)
    - [Job and Internship Timing](https://github.com/sandrofouche/AdvisingWiki/wiki/Job-and-Internship-Timing)
    - [Student Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide)
+   - [Student Portfolio and Project Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Portfolio-and-Project-Guide)
    - [Engineering Resumés: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resumes)
 
 ### Returning and Post-Baccalaureate
@@ -38,6 +41,8 @@
 
  - [Transfer and Destination Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-and-Destination-Planning)
    - [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning)
+   - [Transfer Application Timeline](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline)
+   - [Destination Planning Grid](https://github.com/sandrofouche/AdvisingWiki/wiki/Destination-Planning-Grid)
    - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Credit-Tools)
    - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Institutions-Comparison)
    - [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/UMD-Computer-Science-Advising)

@@ -2,6 +2,8 @@
 
 Use this page to identify referral options. Match the referral to the advising concern, document the referral in the appropriate MC system, and follow up when it affects persistence or registration.
 
+For immediate safety concerns, sexual-misconduct disclosures, behavioral concerns, disability accommodations, conduct reports, or other matters beyond ordinary advising, use [Advisor Referral and Escalation Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation).
+
 ## Academic support
 
  - [MC Learning Centers](https://www2.montgomerycollege.edu/academics/support/learning-centers/) — tutoring, study space, and learning support
@@ -25,5 +27,6 @@ When making a referral, provide the student with the office’s current contact 
  - [Career Advising for Computing Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising) — career-direction prompts, resumé guidance, and career-services referrals
  - [Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide) — student-facing technical resumé resource
  - [Advisor Quick Reference](https://github.com/sandrofouche/AdvisingWiki/wiki/FAQ) — fast referral and escalation prompts
+ - [Advisor Referral and Escalation Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation) — sensitive and non-routine referral routes
 
 Last reviewed: July 2026

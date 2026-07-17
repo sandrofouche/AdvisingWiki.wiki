@@ -62,6 +62,8 @@ Do not expect a normal class assignment, listed with no explanation, to impress 
 
 If something you built was actually put into use—especially if it is still being used—say so. “Built a 7,000-line application used in production” tells a reader far more than “worked on a C# application.”
 
+For help choosing, documenting, and sharing the projects worth showing, use the [Engineering Portfolio and Project Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Portfolio-and-Project-Guide).
+
 ## 5. Writing quality: NO BULLET POINTS
 
 Do not turn your resumé into a wall of bullet fragments. You will need to explain your ideas clearly at work, so show that you can do it here. Full, well-written descriptions prove more than a pile of chopped-up phrases.
