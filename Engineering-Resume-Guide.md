@@ -2,6 +2,8 @@
 
 This is advice from a former software engineer who spent years reviewing resumé after resumé and participating in interviews. It is written for students pursuing engineering, software, and other technical roles. It is not generic resumé advice, because much generic resumé advice is irrelevant—or actively unhelpful—in technical hiring.
 
+This is an opinionated engineering-hiring guide, not universal resumé doctrine. Use judgment when a particular employer, industry, or opportunity genuinely calls for a different approach.
+
 Your resumé is not an autobiography, a buzzword generator, or a declaration that you would very much like a job. It is evidence. Make it easy for a reviewer to see what you have actually done, what you can actually do, and whether you can explain it clearly.
 
 ## 1. Generic resumé rules are often wrong for engineering
@@ -72,7 +74,7 @@ If you may need visa sponsorship or have a more complex immigration situation, u
 
 Ethnicity, race, gender, nationality, and other personal information are yours to disclose or withhold. Decide what you want a prospective employer to know, what is relevant to your professional story, and what kind of workplace you are seeking. A resumé should support the job search you want, not force you to hide or disclose personal information against your judgment.
 
-## 8. Tailoring: do not
+## 8. Tailoring your resumé: probably not
 
 It is reasonable to foreground real experience that is relevant to an opportunity. It is not necessary to rewrite your history so perfectly around every phrase in a job description that it starts to look fabricated. An overly customized resumé can make a reviewer suspect embellishment.
 
