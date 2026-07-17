@@ -14,6 +14,7 @@ Use this section for students actively planning or completing an MC computing cr
 ## Course progress and changing goals
 
  - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites) — workload, CMSC 140/CMSC 226 guidance, prerequisites, and GEIR selection
+ - [Study Skills, Tutoring, and Academic Coaching](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-Tutoring-and-Academic-Coaching) — STSU options, free tutoring, and academic coaching for study habits or time-management needs
  - [Academic Progress, Exceptions, and Graduation](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Progress-Exceptions-and-Graduation) — preliminary guidance for changed plans, exceptions, and completion checkpoints
  - [Cybersecurity and AI Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/Cybersecurity-and-AI-Advising) — clarify goals before changing a credential or course plan
  - [Career Advising for Computing Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising) — connect career questions, projects, credentials, and referrals without making employment promises

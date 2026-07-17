@@ -48,6 +48,8 @@ Consider CMSC 110 (Computer Concepts) or CMSC 100 (Fundamentals of Computer Prog
 
 The more important readiness question is analytical thinking. A student with demonstrated advanced analytical habits can often manage a fuller load, even with limited programming experience. A student who lacks basic analytical skills is likely to struggle in the programming sequence regardless of a lighter schedule or fewer outside obligations; make a support referral and discuss an appropriate entry point rather than relying on credit-load reduction alone.
 
+When the primary barrier is study habits, time management, mathematics confidence, or broader academic organization, use [Study Skills, Tutoring, and Academic Coaching](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-Tutoring-and-Academic-Coaching). Discuss the appropriate STSU course, tutoring, or academic coaching alongside—not instead of—a realistic course-load plan.
+
 When discussing workload, explain the genuine tradeoff: delaying mathematics or CS indiscriminately can create later bottlenecks because those sequences tend to escalate together. Build reserve into the first schedule where appropriate, but map the next terms before deferring a foundational course.
 
 ### After CMSC 140: readiness for the next programming course
@@ -60,6 +62,6 @@ Discuss the student's CMSC 140 grade, project performance, study habits, and con
 
 When the student has a likely destination, use electives strategically rather than filling them with whichever course is most convenient. Examples include MATH 284 for linear-algebra preparation, PSYC 100 for HCI or human-centered AI interests, a foreign-language course when the destination requires it, and a second lab-science course when the destination requires a sequence. Confirm the destination's equivalency and catalog year before treating any course as a guaranteed requirement match.
 
-See [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning) for the elective-selection workflow, [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/UMD-Computer-Science-Advising) for ULC planning, and the [UMBC destination page](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Destination-University-of-Maryland-Baltimore-County) for UMBC science and language sequencing.
+See [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning) for the elective-selection workflow, [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/UMD-Computer-Science-Advising) for ULC planning, the [UMBC destination page](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Destination-University-of-Maryland-Baltimore-County) for UMBC science and language sequencing, and [Study Skills, Tutoring, and Academic Coaching](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-Tutoring-and-Academic-Coaching) for academic-support options.
 
 Last reviewed: July 2026

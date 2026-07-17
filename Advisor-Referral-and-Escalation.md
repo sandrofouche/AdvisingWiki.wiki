@@ -6,12 +6,19 @@ Use this page when an advising conversation moves beyond ordinary academic plann
 
 If there is an immediate threat to life or safety, call **911** and notify MC Public Safety. MC directs the College community to use 911 for life-threatening emergencies and Public Safety Central Dispatch at **240-567-3333** (or 7-3333 from a campus phone). Do not wait to complete a form before seeking emergency help.
 
- - [MC Public Safety, Health, and Emergency Management](https://www.montgomerycollege.edu/offices/public-safety-health-emergency-management/index.html)
- - [MC incident-report guidance](https://www.montgomerycollege.edu/offices/student-affairs/submit-incident-report.html)
+### Public Safety contact and locations
+
+Public Safety Central Dispatch serves all campuses and locations at **240-567-3333**; the office is staffed for routine, urgent, and emergency calls. Campus offices are:
+
+ - **Germantown:** SA 269
+ - **Rockville:** SV 122
+ - **Takoma Park/Silver Spring:** ST 117
+
+For non-emergency information or outreach, use [MC Public Safety](https://www.montgomerycollege.edu/offices/public-safety-health-emergency-management/public-safety/index.html) or [PublicSafety@montgomerycollege.edu](mailto:PublicSafety@montgomerycollege.edu). Do not use email for an emergency.
 
 ## Student behavior or wellbeing that raises concern
 
-For concerning behavior that is not an immediate emergency, use MC's [Behaviors of Concern Report / Behavioral Intervention Team process](https://www.montgomerycollege.edu/offices/student-affairs/submit-incident-report.html). The official process identifies concerns such as severe anxiety, depression, unusual behavior, or other general concern about a student. A BIT report does not replace calling emergency services when there is immediate danger.
+For concerning behavior that is not an immediate emergency, use MC's [Behaviors of Concern Report](https://www.montgomerycollege.edu/offices/student-affairs/submit-incident-report.html). It is the official reporting contact for MC's campus-based **Behavioral Intervention Teams (BITs)** and routes the report to the BIT Chair and/or Dean of Student Affairs. The teams include campus Student Affairs, Counseling, Disability Support Services, Student Life, and Public Safety personnel. For current BIT membership or a direct consultation question, use the [current team listing and Dean of Student Affairs contact](https://www.montgomerycollege.edu/offices/student-affairs/submit-incident-report.html). A BIT report does not replace calling 911/Public Safety when there is immediate danger.
 
 For a student seeking personal counseling or wellness support, use [MC Personal Counseling](https://www.montgomerycollege.edu/counseling-and-advising/personal-counseling.html) and the [Student Wellness Center](https://www.montgomerycollege.edu/life-at-mc/student-wellness-center/). Do not attempt to provide ongoing counseling through an advising appointment.
 
@@ -31,7 +38,9 @@ Use MC's [incident-report process](https://www.montgomerycollege.edu/offices/stu
 
 ## Basic needs, financial hardship, and other support
 
-For food, housing, personal-safety, health, or related basic-needs concerns, begin with the [Student Wellness Center](https://www.montgomerycollege.edu/life-at-mc/student-wellness-center/). For ordinary academic, financial-aid, career, or counseling referrals, use [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources).
+For food, housing, personal-safety, health, childcare, transportation, financial, or related basic-needs concerns, begin with the [Student Wellness Center](https://www.montgomerycollege.edu/life-at-mc/student-wellness-center/) and [Social Resource Program](https://www.montgomerycollege.edu/life-at-mc/student-wellness-center/social-resource-program.html). The Social Resource Program provides one-on-one coaching and connections to emergency assistance funding and community resources.
+
+For immediate food and hygiene support, MC's [Fuel for Success Food Campaign](https://www.montgomerycollege.edu/life-at-mc/student-wellness-center/fuel-for-success-food-campaign.html) lists Mobile Markets, campus food pantries, and Raptor Essentials Food Lockers. Donated clothing and other goods may be available through campus support resources, but stock varies; ask the Student Wellness Center or Social Resource Program rather than promising availability. For ordinary academic, financial-aid, career, or counseling referrals, use [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources).
 
 ## Document and follow up appropriately
 
