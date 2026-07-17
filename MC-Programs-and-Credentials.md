@@ -41,6 +41,8 @@ Cybersecurity is a separate MC program rather than one of the Computer Science a
  - Confirm whether a change of program affects financial aid, graduation timing, or transfer eligibility.
  - Use MC's [Change Your Major](https://www.montgomerycollege.edu/admissions-registration/student-resources/change-your-major.html) resource when a documented program change is appropriate.
 
+For career-direction or certification-value questions, use [Career Advising for Computing Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising) to connect the student's stated goal to a coherent academic plan and an appropriate career-services referral.
+
 MC describes AA degrees as generally 60–70 credit credentials and certificates as shorter credentials of at least 12 credits; verify the current catalog for each specific program.
 
 Last reviewed: July 2026

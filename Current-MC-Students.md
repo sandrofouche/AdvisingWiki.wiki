@@ -15,6 +15,8 @@ Use this section for students actively planning or completing an MC computing cr
 
  - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites) — workload, CMSC 140/CMSC 226 guidance, prerequisites, and GEIR selection
  - [Cybersecurity and AI Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/Cybersecurity-and-AI-Advising) — clarify goals before changing a credential or course plan
+ - [Career Advising for Computing Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising) — connect career questions, projects, credentials, and referrals without making employment promises
+ - [Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide) — shareable, student-facing guide for technical resumé preparation
  - [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources) — early referral when performance or circumstances threaten progress
 
 When transfer becomes a likely goal, continue in [Transfer and Destination Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-and-Destination-Planning).

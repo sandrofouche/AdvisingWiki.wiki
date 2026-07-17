@@ -22,6 +22,8 @@ When making a referral, provide the student with the office’s current contact 
 
  - [Placement and First Registration](https://github.com/sandrofouche/AdvisingWiki/wiki/Placement-and-First-Registration) — first-programming readiness and early scheduling concerns
  - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites) — workload, sequence, and CMSC 140/CMSC 226 guidance
+ - [Career Advising for Computing Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising) — career-direction prompts, resumé guidance, and career-services referrals
+ - [Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide) — student-facing technical resumé resource
  - [Advisor Quick Reference](https://github.com/sandrofouche/AdvisingWiki/wiki/FAQ) — fast referral and escalation prompts
 
 Last reviewed: July 2026

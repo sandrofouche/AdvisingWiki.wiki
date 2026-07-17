@@ -24,6 +24,9 @@
    - [MC Programs and Credentials](https://github.com/sandrofouche/AdvisingWiki/wiki/MC-Programs-and-Credentials)
    - [Course Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites)
    - [Cybersecurity and AI](https://github.com/sandrofouche/AdvisingWiki/wiki/Cybersecurity-and-AI-Advising)
+   - [Career Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising)
+   - [Student Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide)
+   - [Engineering Resumés: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resumes)
 
 ### Returning and Post-Baccalaureate
 

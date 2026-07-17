@@ -1,0 +1,89 @@
+# Engineering Resumé Guide
+
+This is advice from a former software engineer who spent years reviewing resumé after resumé and participating in interviews. It is written for students pursuing engineering, software, and other technical roles. It is not generic resumé advice, because much generic resumé advice is irrelevant—or actively unhelpful—in technical hiring.
+
+Your resumé is not an autobiography, a buzzword generator, or a declaration that you would very much like a job. It is evidence. Make it easy for a reviewer to see what you have actually done, what you can actually do, and whether you can explain it clearly.
+
+## Use the right technical words
+
+If a domain-specific word is accurate, use it. In software engineering, *implemented* is a real and useful word. Do not replace it because someone says people do not “implement” things. They do.
+
+Likewise, do not play the “never reuse a verb” game. If the accurate word is *implemented*, use *implemented*. Precision beats artificial variety every time.
+
+## Skip the objective statement
+
+Most objective statements say, in effect, “I would like a job, preferably this one.” That is already understood. They use valuable space and often force a student with limited experience to pretend they know the exact title they should pursue.
+
+Use the space to show actual work instead.
+
+## Do not tell me you are impressive. Show me.
+
+“Leadership skills,” “strong communicator,” “hard worker,” and “team player” are not evidence. They are claims anyone can type.
+
+If you have leadership experience, show it: you were elected, promoted, trusted with a responsibility, led an event, trained others, owned a problem, or held a sustained role. If you communicate well, prove it with clear writing and descriptions that make the value of your work obvious.
+
+Your job title is not an accomplishment. A reviewer already knows what a waiter, bartender, cashier, intern, or help-desk employee generally does. Explain what you did that was larger, harder, more responsible, more technical, or more successful than the bare definition of the job.
+
+## Numbers are your friends—when they are honest
+
+Quantify the work when a number helps a reviewer understand scale. How many hours? Customers? Tables? Users? Team members? Lines or modules of code? Languages? Systems? How large was the organization? What did you improve, support, deliver, or own?
+
+Numbers are not magic and you should not invent precision. Use them to clarify the work, not to decorate it.
+
+## Skills are only useful if they mean something
+
+A skills section can help when you have little experience. “Java” by itself does not say much. “Three years using Java, including Java 23–25, in coursework and personal projects” says more. Better still: describe the work in which you used Java, the technical choices you made, and the result.
+
+If a skill or technology appears on your resumé, expect to be questioned about it—possibly at length. If you do not want to discuss it, cannot explain it, or would not want to use it as part of the job, leave it off.
+
+## Projects count. Make them count.
+
+If you do not yet have professional technical experience, significant personal projects belong on your resumé. Class projects can also belong there when they demonstrate real complexity, technical depth, your individual contribution, or a result you can explain.
+
+Do not expect a routine class assignment, listed without context, to impress anyone. Describe the problem, what you personally built, the languages and tools used, the hard part, and the outcome. Be honest about collaboration: group work is fine; claiming all of it as your own is not.
+
+## Write like someone we would want to work with
+
+A list of bullet fragments is not automatically a good resumé. You need to communicate your ideas clearly in real workplaces, so write clearly here. Complete, well-written descriptions can show that better than a pile of clipped fragments.
+
+This is the document you are using to persuade someone to hire you. If it is careless, vague, hard to read, or full of mistakes, a reviewer may reasonably wonder how much care you will put into the work after you are hired. Proofread it. Then have another capable person read it.
+
+## Tailoring is not lying with better formatting
+
+It is reasonable to foreground real experience that is relevant to an opportunity. It is not necessary to rewrite your history so perfectly around every phrase in a job description that it starts to look fabricated. An overly customized resumé can make a reviewer suspect embellishment.
+
+Keep the record consistent, truthful, and recognizably yours.
+
+## Never lie. Not once.
+
+One lie is enough to make a reviewer wonder how many others are hiding in the document. Do not inflate titles, invent responsibilities, claim sole authorship of group work, list a technology you cannot discuss, or turn a class assignment into professional employment.
+
+There is no safe version of “mostly true” on a resumé.
+
+## Leave off the things that no longer matter
+
+Once you begin college, most high-school activities are no longer important. Once you have substantial professional experience, much of your college activity will fade as well. Keep an item when it shows a relevant skill, sustained commitment, unusual accomplishment, or meaningful responsibility.
+
+Hobbies and interests are personal. They usually do not belong on a professional resumé unless they translate into a useful skill or unusual achievement. Fluency in Japanese can matter; an interest in anime usually does not. The same rule applies to casual clubs and intramural sports. A substantial long-term achievement such as Eagle Scout or Ambassador can be an early-career exception because it shows years of commitment and leadership.
+
+## Work authorization and personal information are your choices
+
+Do not feel compelled to disclose ethnicity, race, gender, nationality, or other personal information. Decide what you want a prospective employer to know and what is relevant to your professional story.
+
+If you are already authorized to work in the United States and believe that a clear factual statement will answer an obvious question, you may choose to say “authorized to work in the U.S.” If you may need visa sponsorship or have a more complex immigration situation, use the employer's specific application questions and seek guidance from career and international-student resources. Do not try to solve a complicated work-authorization issue with a vague line on a resumé.
+
+You may also decide that visible identity or community involvement helps you identify workplaces where you would feel welcome. That is your decision. A resumé should support the job search you want, not force you to hide or disclose personal information against your judgment.
+
+## Before you send it
+
+Ask yourself:
+
+ - Can I explain and defend every line on this resumé?
+ - Does it show what I did, rather than merely claim what I am?
+ - Does it tell a reviewer something more useful than the job title alone?
+ - Are the technical details accurate and specific enough to be meaningful?
+ - Did I remove anything that is irrelevant, unsupported, or there only because I thought a resumé “should” include it?
+
+For help with a draft, job-search strategy, interviews, and employer-facing guidance, use [Montgomery College Student Career and Employment Services](https://www.montgomerycollege.edu/life-at-mc/student-career-and-employment-services/).
+
+Last reviewed: July 2026
