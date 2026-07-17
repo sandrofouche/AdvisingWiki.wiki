@@ -27,6 +27,8 @@ When a student is choosing a destination or graduate pathway, use career interes
 
 For an engineering-focused resumé conversation, share the student-facing [Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide). Use the internal [Engineering Resumés: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resumes) page for advisor prompts and referral guidance. Encourage students to retain accurate records of projects, technologies, outcomes, and dates as they progress rather than reconstructing them when an opportunity appears.
 
+When a student is targeting a particular job, internship, co-op, research role, or graduation-term position, use [Job and Internship Timing: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Job-and-Internship-Timing). Start preparation at least two academic terms ahead, apply as positions open, and do not promise a fixed interview or decision timeline.
+
 ## A rule of thumb for evaluating certifications
 
 One useful, deliberately rough lens is to judge the employment signal of a certification by the amount of serious study a good student would need to earn it—not by the number of letters in its name or the marketing around it. This is a heuristic, not a conversion formula and not a promise about hiring outcomes.
@@ -47,6 +49,7 @@ At later advising checkpoints, ask whether a new career interest, internship, jo
 
  - [Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide) — student-facing resource
  - [Engineering Resumés: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resumes)
+ - [Job and Internship Timing: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Job-and-Internship-Timing)
  - [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources)
  - [Cybersecurity and AI Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/Cybersecurity-and-AI-Advising)
 

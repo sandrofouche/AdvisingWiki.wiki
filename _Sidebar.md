@@ -25,6 +25,7 @@
    - [Course Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites)
    - [Cybersecurity and AI](https://github.com/sandrofouche/AdvisingWiki/wiki/Cybersecurity-and-AI-Advising)
    - [Career Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising)
+   - [Job and Internship Timing](https://github.com/sandrofouche/AdvisingWiki/wiki/Job-and-Internship-Timing)
    - [Student Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide)
    - [Engineering Resumés: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resumes)
 
