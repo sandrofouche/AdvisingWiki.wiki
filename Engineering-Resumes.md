@@ -9,11 +9,15 @@ Use [Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wik
 ## Advisor prompts
 
  - What opportunity is the student targeting: internship, part-time technical work, first full-time role, transfer-related opportunity, or a different field?
+ - Which section is the student's strongest evidence right now: work experience, skills and projects, or education? Is it leading the resumé? Is work experience in reverse chronological order?
  - Which projects are genuinely the student's own work, and what was their specific contribution to group work?
  - Can the student explain each listed language, framework, tool, certification, and skill in a follow-up conversation?
  - Does each experience description show what the student actually did, rather than merely restating the job title?
+ - If the student's work is not technical, does the description still show useful evidence of scale, responsibility, safety, judgment, training, leadership, or service to real people—without misrepresenting the work as engineering?
  - Are claims of leadership, communication, and technical ability supported by concrete examples or outcomes?
  - Does the draft distinguish education in progress, completed credentials, and prior degrees accurately?
+ - Does the student have a professional online resumé, profile, or portfolio that can be found by recruiters, and does it match the submitted resumé without exposing contact information they prefer to keep private?
+ - Does the student understand when and how to state work authorization factually, without making assumptions about their immigration situation or other personal information?
 
 Do not advise students to inflate titles, list technologies they cannot discuss, present class work as professional employment, or claim sole authorship of collaborative work.
 
