@@ -13,6 +13,12 @@ UMD's [Computing Majors](https://studentsuccess.umd.edu/computing-majors) resour
  - Advisors should require an alternate major or related computing pathway in the transfer discussion.
  - Students who matriculated at a Maryland community college or USM institution before Fall 2024 may have a different transition rule; verify the applicable cohort with UMD before advising.
 
+### Maryland Transfer Advantage Program (MTAP)
+
+[MTAP](https://admissions.umd.edu/apply/maryland-transfer-advantage-program) is available to eligible MC students and is worth discussing early. It provides a guaranteed **university-admission** pathway when the student completes the published requirements, including the required credit/degree milestone, fundamental English and mathematics, GPA standard, and early-action transfer application. It also offers transfer advising and limited discounted UMD summer/winter enrollment.
+
+Do not present MTAP as a CS-admission solution. It does not guarantee entry to the CS LEP, Computer Engineering, Information Systems, or another selective program. Students with a previously earned bachelor's degree are not eligible. See [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) for the current high-level screening points.
+
 ## If Computer Science admission is not available
 
 When a student identifies UMD as the only acceptable destination, ask what they want to do with computing before treating CS admission as the only successful outcome. A student who is not admitted to the CS LEP may still find a strong fit in another UMD computing major, depending on preparation, interests, and admission requirements.

@@ -17,6 +17,12 @@ Morgan State University is Maryland’s public urban research university and an 
  - Review the current Computer Science articulation guide before recommending MC courses, grades, or degree timing.
  - Check Morgan’s residency rule and any scholarship or transfer-incentive deadlines separately from admission.
 
+### Connect Program
+
+Morgan’s [Connect Program](https://www.morgan.edu/office-of-transfer-initiatives/connect-program) is an alternative-admission pathway for Maryland or D.C. students who applied to Morgan but were not admitted based on their high-school record. Participants attend a Maryland community college, use ARTSYS and Morgan transfer advising, and reapply as transfers after meeting the current transferable-credit and GPA requirements.
+
+This is valuable when the student's first-year application result—not the intended CS major—is the barrier. It is not a universal MC-to-Morgan guarantee: the current program requires at least 24 transferable credits, a 2.5 community-college GPA, and fall transfer. See [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs).
+
 ## MC course planning
 
 Morgan's CS sequence makes the lower-division core unusually clear: introductory programming, Calculus I and II, data structures, discrete structures, linear algebra, and probability/statistics. Map those courses before recommending specialized computing electives; MATH 284 is particularly worth checking as linear algebra. Then use the selected Morgan CS elective area—such as data, security, systems, or cloud computing—to decide whether an additional MC technical elective has a documented benefit.

@@ -15,6 +15,12 @@ Discuss Capitol Tech when a student wants a specialized technology environment, 
 
 Obtain a current transfer-credit evaluation and confirm the intended bachelor's program before selecting MC electives. Review total cost, modality, transfer-credit limits, program-specific prerequisites, and the difference between a specialized technology curriculum and a traditional university Computer Science curriculum.
 
+### MC articulation pathway
+
+Capitol Tech’s current [MC partnership page](https://www.captechu.edu/about-capitol/capitol-partners/community-colleges/montgomery-college) identifies a B.S. Cybersecurity articulation agreement. It may be useful for the named cybersecurity route, but it is not a general MC CS A.A.-to-Capitol Computer Science guarantee. Confirm the student’s MC program, intended Capitol degree, current agreement, and total cost before treating the pathway as a reason to select a course.
+
+See [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) for the distinction between a named articulation route and a broad transfer program.
+
 ## MC course planning
 
 Plan from the intended Capitol degree, not from the institution name alone. For a traditional Computer Science path, evaluate the MC programming sequence, Calculus I and II, English composition, and a laboratory science first; Capitol's published community-college pathways use those areas as lower-level preparation. For cybersecurity or another specialized program, determine whether a networking, security, or systems course advances the selected degree before using a free elective.

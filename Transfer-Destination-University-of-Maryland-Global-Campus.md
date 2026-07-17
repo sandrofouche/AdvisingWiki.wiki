@@ -21,6 +21,12 @@ UMGC is a public, primarily online and flexible transfer destination. Use this p
 
 Use the MC degree audit and the current UMGC program requirements together. Preserve the student’s completed MC coursework and avoid unnecessary additional MC credits when the destination can confirm a cleaner route.
 
+### Degree Destination: MC to UMGC
+
+[Degree Destination: MC to UMGC](https://www.umgc.edu/business-partners/community-college/montgomery-college) is an MC-specific dual-admission program. The current instructions call for the program release form before the student completes 45 MC credits. It provides co-advising, an application-fee waiver, and a planned junior transfer route after the associate degree. This is especially worth raising with students who need an online or working-adult-friendly completion plan.
+
+The program does not decide how individual MC courses apply to UMGC Computer Science, Software Development and Security, Information Technology, or Cybersecurity. Use the degree plan and transfer evaluation as well. See [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs).
+
 ## MC course planning
 
 The crucial choice is the UMGC major: Computer Science has a different lower-division foundation from Software Development and Security, Information Technology, or Cybersecurity. Use the program plan and the transfer estimate to identify remaining general education and major foundations, then avoid taking additional MC courses that will arrive only as surplus electives. For a student targeting the CS degree, prioritize documented mathematics/programming matches over an unfocused collection of technology certificates.

@@ -19,6 +19,12 @@ Official sources:
 
 Requirements, course equivalencies, and transfer deadlines can change. Refer transcript-specific questions to UMBC and MC before finalizing the advising plan.
 
+## Transfer Student Alliance (TSA) and MC pathways
+
+UMBC’s [Transfer Student Alliance](https://umbc.edu/admissions/undergraduate/transfer-students/tsa/) is the comparable formal program for eligible MC students who plan to earn an associate degree before transfer. It can provide pre-transfer access and, after its published degree, GPA, timeline, and application conditions are met, guaranteed UMBC admission and other transition benefits. The [UMBC–MC partnership page](https://umbc.edu/admissions/undergraduate/transfer-students/community-college-partnerships/) also lists an MC A.A. Computer Science to UMBC B.S. Computer Science articulation agreement.
+
+Both are university/pathway advantages, not a substitute for the CS major rules. A TSA student can still enter as Pre-Computer Science and must meet the CS gateway and residency requirements. Screen the student early against the current TSA conditions and the intended UMBC campus; see [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs).
+
 ## MC course planning
 
 For UMBC CS, map the programming sequence, discrete structures, and Calculus I and II before elective work. For the UMBC-Shady Grove option, the published preparation is more specific: CS I and II require a B or better; discrete structures and Calculus I/II require a C or better; linear algebra, two natural-science courses with at least one lab, composition, GEIR work, and 201-level world language are strongly recommended. MATH 284 has a clear planning value here, but each MC equivalency still needs confirmation.

@@ -6,6 +6,7 @@ Use this section after a student identifies transfer as an objective or names on
  - [Transfer Application Timeline: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline) — preliminary application-cycle checkpoints and document planning
  - [Destination Planning Grid: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Destination-Planning-Grid) — preliminary student/destination/major planning record
  - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Credit-Tools) — ARTSYS, equivalency databases, and official evaluation routes
+ - [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) — MTAP, UMBC TSA, UMGC Degree Destination, and destination-specific agreements
  - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Institutions-Comparison) — destination landing page, Maryland comparator set, and CSRankings-informed discovery
  - [UMD Computer Science Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/UMD-Computer-Science-Advising) — UMD CS LEP, lower-level planning, and Upper-Level Concentration guidance
  - [Career Advising for Computing Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising) — use a student's career direction as one input to program fit, elective choices, and referrals
