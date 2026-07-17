@@ -1,6 +1,6 @@
 # New Student Advising Checklist
 
-Use this checklist when advising a student who is new to Montgomery College or beginning Computer Science coursework here. Confirm the current MC process rather than treating the checklist as a student-facing script.
+Use this checklist when advising a student who is** new to Montgomery College** or beginning Computer Science coursework here. Confirm the current MC process rather than treating the checklist as a student-facing script.
 
 ## Before registering
 
