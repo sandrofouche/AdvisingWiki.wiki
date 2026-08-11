@@ -50,15 +50,19 @@ Map the programming sequence, discrete structures, and Calculus I and II before 
  - Calculus I and II: C or better
  - The required grade must be earned within two attempts; a withdrawal counts as an attempt.
 
-### Strongly recommended before transfer
+### Required CS degree coursework to plan at MC
 
-Prioritize these before unstructured technical electives when the MC equivalencies and degree audit support them:
+UMBC's [required-course page](https://advising.coeit.umbc.edu/computer-science-required-courses/) makes clear that linear algebra, statistics, and a science sequence are part of the B.S. in Computer Science—not optional science exposure. When MC equivalencies support it, complete these requirements before transfer rather than leaving them to compete with upper-level CS work:
 
- - MATH 284 / linear algebra, with a C or better and no more than one prior attempt.
- - Two natural-science courses in biology, chemistry, or physics, including at least one laboratory course, with a C or better and no more than one prior attempt.
- - English composition, two arts-and-humanities courses in different disciplines, three social-science courses in at least two disciplines, and 201-level world language when applicable.
+ - linear algebra and the required statistics course;
+ - **one complete two-course science sequence**: UMBC Biology (BIOL 140 and 141), Chemistry (CHEM 101 and 102), or Physics (PHYS 121 and 122); and
+ - one approved laboratory science (UMBC lists SCI 101L, CHEM 102L, PHYS 122L, or GES 286).
 
-UMBC’s published CS preparation language requires **two natural-science courses with at least one lab**; it does not say that they must be sequential. For MC course selection, prefer a coherent sequence where it fits the student’s plan—for example, Chemistry I and II rather than two unrelated science surveys—because it keeps later options open and provides stronger preparation. Do not describe a science sequence as a written UMBC CS admission requirement unless UMBC pre-transfer advising confirms it for the student’s catalog year or program.
+Do not mix two unrelated science surveys and call the requirement complete. Use ARTSYS and the current MC–UMBC agreement to map a full biology, chemistry, or physics sequence and its laboratory component before registration. For a Shady Grove applicant, the published pre-transfer guidance sets a C-or-better and no-more-than-one-prior-attempt target for linear algebra and the science courses; use that standard as the conservative planning target unless UMBC advises otherwise.
+
+### Other work strongly recommended before transfer
+
+Prioritize English composition, two arts-and-humanities courses in different disciplines, three social-science courses in at least two disciplines, and 201-level world language when applicable. These are UMBC graduation requirements, and the Shady Grove program notes that many cannot be completed there.
 
 ## Transfer-credit tool
 
