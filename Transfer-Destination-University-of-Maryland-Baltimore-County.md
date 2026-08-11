@@ -55,7 +55,7 @@ Map the programming sequence, discrete structures, and Calculus I and II before 
 UMBC's [required-course page](https://advising.coeit.umbc.edu/computer-science-required-courses/) makes clear that linear algebra, statistics, and a science sequence are part of the B.S. in Computer Science—not optional science exposure. When MC equivalencies support it, complete these requirements before transfer rather than leaving them to compete with upper-level CS work:
 
  - linear algebra and the required statistics course;
- - **one complete two-course science sequence**: UMBC Biology (BIOL 140 and 141), Chemistry (CHEM 101 and 102), or Physics (PHYS 121 and 122); and
+ - **one complete two-course science sequence**: UMBC Biology (BIOL 141 and 142), Chemistry (CHEM 101 and 102), or Physics (PHYS 121 and 122); and
  - one approved laboratory science (UMBC lists SCI 101L, CHEM 102L, PHYS 122L, or GES 286).
 
 Do not mix two unrelated science surveys and call the requirement complete. Use ARTSYS and the current MC–UMBC agreement to map a full biology, chemistry, or physics sequence and its laboratory component before registration. For a Shady Grove applicant, the published pre-transfer guidance sets a C-or-better and no-more-than-one-prior-attempt target for linear algebra and the science courses; use that standard as the conservative planning target unless UMBC advises otherwise.
@@ -69,11 +69,11 @@ Use the following established MC course planning map with the current UMBC trans
 | Programming and discrete structures | CMSC 201, 202, 203 | CMSC 203, 204, 207 |
 | Calculus and linear algebra | MATH 151, 152, 221 | MATH 181, 182, 284 |
 | Chemistry sequence | CHEM 101, 102 | CHEM 131, 132 |
-| Biology credit mapping | BIOL 141, 142 | BIOL 150, 151 |
-| Physics credit mapping | PHYS 161, 262 | PHYS 121, 122 |
+| Biology sequence | BIOL 141, 142 | BIOL 150, 151 |
+| Physics sequence | PHYS 121, 122 | PHYS 161, 262 |
 | Applied statistics | STAT 355 | No direct MC equivalency is currently listed; do not promise that an MC statistics course fulfills this requirement. |
 
-The current UMBC required-course page lists the degree science sequences as BIOL 140/141, CHEM 101/102, or PHYS 121/122. The Biology and Physics credit mappings above should therefore be confirmed with UMBC against the student's catalog year and degree audit before they are treated as satisfying the required sequence. Chemistry is the cleanest currently documented MC-to-required-sequence match.
+The UMBC public transfer database may lag current course numbering. For MC advising, use the Biology and Physics mappings above: MC BIOL 150/151 corresponds to UMBC BIOL 141/142, and MC PHYS 161/262 corresponds to UMBC PHYS 121/122. As always, confirm unusual transcripts or degree-audit discrepancies with UMBC before registration.
 
 ### Other work strongly recommended before transfer
 
