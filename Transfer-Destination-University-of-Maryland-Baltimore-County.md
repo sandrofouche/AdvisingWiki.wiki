@@ -39,7 +39,26 @@ Both are university/pathway advantages, not a substitute for the CS major rules.
 
 ## MC course planning
 
-For UMBC CS, map the programming sequence, discrete structures, and Calculus I and II before elective work. For the UMBC-Shady Grove option, the published preparation is more specific: CS I and II require a B or better; discrete structures and Calculus I/II require a C or better; linear algebra, two natural-science courses with at least one lab, composition, GEIR work, and 201-level world language are strongly recommended. MATH 284 has a clear planning value here, but each MC equivalency still needs confirmation.
+UMBC’s main campus and Shady Grove award the same B.S. in Computer Science, and the [CS gateway and repeat policy](https://advising.coeit.umbc.edu/gateway-information/computer-science-gateway/) applies to either route. The detailed pre-transfer course list is published on the [UMBC–Shady Grove CS page](https://shadygrove.umbc.edu/program/computer-science/); use it as the default planning checklist for a student targeting either campus, while verifying a transcript-specific plan with UMBC.
+
+### Required before transfer or for CS-major eligibility
+
+Map the programming sequence, discrete structures, and Calculus I and II before elective work:
+
+ - Computer Science I and II: B or better
+ - Discrete Structures: C or better
+ - Calculus I and II: C or better
+ - The required grade must be earned within two attempts; a withdrawal counts as an attempt.
+
+### Strongly recommended before transfer
+
+Prioritize these before unstructured technical electives when the MC equivalencies and degree audit support them:
+
+ - MATH 284 / linear algebra, with a C or better and no more than one prior attempt.
+ - Two natural-science courses in biology, chemistry, or physics, including at least one laboratory course, with a C or better and no more than one prior attempt.
+ - English composition, two arts-and-humanities courses in different disciplines, three social-science courses in at least two disciplines, and 201-level world language when applicable.
+
+UMBC’s published CS preparation language requires **two natural-science courses with at least one lab**; it does not say that they must be sequential. For MC course selection, prefer a coherent sequence where it fits the student’s plan—for example, Chemistry I and II rather than two unrelated science surveys—because it keeps later options open and provides stronger preparation. Do not describe a science sequence as a written UMBC CS admission requirement unless UMBC pre-transfer advising confirms it for the student’s catalog year or program.
 
 ## Transfer-credit tool
 
