@@ -13,15 +13,27 @@ Official sources:
 
  - Transfer students may initially be admitted as Pre-Computer Science.
  - Students must satisfy the Computer Science gateway requirements to enter the full major.
- - UMBC’s published program information identifies CMSC 201 and CMSC 202 as gateway courses and includes GPA and grade requirements across gateway courses.
+ - UMBC’s published program information identifies CMSC 201, CMSC 202, and CMSC 203 as gateway courses and includes GPA and grade requirements across gateway courses.
  - Transfer students must complete a minimum number of CMSC, CMPE, or ENEE credits at UMBC.
  - Confirm how each MC course transfers before assuming it satisfies a UMBC major requirement.
 
 Requirements, course equivalencies, and transfer deadlines can change. Refer transcript-specific questions to UMBC and MC before finalizing the advising plan.
 
+## Gateway & Repeat Requirements
+
+Students who have not yet passed the gateway are Pre-Computer Science majors.
+Students are admitted to the computer science program only when they pass all three of the following Gateway courses:
+
+ - CMSC 201 – Computer Science I, B or better required
+ - CMSC 202 – Computer Science II, B or better required
+ - CMSC 203 - Discrete Math, C or better required
+
+Computer Science/ Pre-Computer Science majors are permitted two attempts in courses required for the major. A course in which the student receives a grade of “W” (Withdraw) is counted as an attempt. This policy applies to courses taken at UMBC or another institution.
+
+
 ## Transfer Student Alliance (TSA) and MC pathways
 
-UMBC’s [Transfer Student Alliance](https://umbc.edu/admissions/undergraduate/transfer-students/tsa/) is the comparable formal program for eligible MC students who plan to earn an associate degree before transfer. It can provide pre-transfer access and, after its published degree, GPA, timeline, and application conditions are met, guaranteed UMBC admission and other transition benefits. The [UMBC–MC partnership page](https://umbc.edu/admissions/undergraduate/transfer-students/community-college-partnerships/) also lists an MC A.A. Computer Science to UMBC B.S. Computer Science articulation agreement.
+UMBC’s [Transfer Student Alliance](https://umbc.edu/admissions/undergraduate/transfer-students/tsa/) is comparable to College Park's MTAP program for eligible MC students who plan to earn an associate degree before transfer. It can provide pre-transfer access and, after its published degree, GPA, timeline, and application conditions are met, guaranteed UMBC admission and other transition benefits. The [UMBC–MC partnership page](https://umbc.edu/admissions/undergraduate/transfer-students/community-college-partnerships/) also lists an MC A.A. Computer Science to UMBC B.S. Computer Science articulation agreement.
 
 Both are university/pathway advantages, not a substitute for the CS major rules. A TSA student can still enter as Pre-Computer Science and must meet the CS gateway and residency requirements. Screen the student early against the current TSA conditions and the intended UMBC campus; see [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs).
 
