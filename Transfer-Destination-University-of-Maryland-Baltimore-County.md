@@ -60,6 +60,21 @@ UMBC's [required-course page](https://advising.coeit.umbc.edu/computer-science-r
 
 Do not mix two unrelated science surveys and call the requirement complete. Use ARTSYS and the current MC–UMBC agreement to map a full biology, chemistry, or physics sequence and its laboratory component before registration. For a Shady Grove applicant, the published pre-transfer guidance sets a C-or-better and no-more-than-one-prior-attempt target for linear algebra and the science courses; use that standard as the conservative planning target unless UMBC advises otherwise.
 
+### MC-to-UMBC planning map
+
+Use the following established MC course planning map with the current UMBC transfer evaluation. A transfer equivalency and fulfillment of a particular UMBC degree requirement are separate questions; the degree audit controls.
+
+| UMBC area | UMBC course(s) | MC course(s) to plan or evaluate |
+| --- | --- | --- |
+| Programming and discrete structures | CMSC 201, 202, 203 | CMSC 203, 204, 207 |
+| Calculus and linear algebra | MATH 151, 152, 221 | MATH 181, 182, 284 |
+| Chemistry sequence | CHEM 101, 102 | CHEM 131, 132 |
+| Biology credit mapping | BIOL 141, 142 | BIOL 150, 151 |
+| Physics credit mapping | PHYS 161, 262 | PHYS 121, 122 |
+| Applied statistics | STAT 355 | No direct MC equivalency is currently listed; do not promise that an MC statistics course fulfills this requirement. |
+
+The current UMBC required-course page lists the degree science sequences as BIOL 140/141, CHEM 101/102, or PHYS 121/122. The Biology and Physics credit mappings above should therefore be confirmed with UMBC against the student's catalog year and degree audit before they are treated as satisfying the required sequence. Chemistry is the cleanest currently documented MC-to-required-sequence match.
+
 ### Other work strongly recommended before transfer
 
 Prioritize English composition, two arts-and-humanities courses in different disciplines, three social-science courses in at least two disciplines, and 201-level world language when applicable. These are UMBC graduation requirements, and the Shady Grove program notes that many cannot be completed there.
