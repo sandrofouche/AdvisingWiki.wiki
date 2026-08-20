@@ -20,6 +20,10 @@ Review placement results, prerequisite options, workload, and a realistic sequen
 
 Review before first registration, before major prerequisite sequences, after roughly 30 credits, before graduation, and before a transfer application. See the milestone sequence in [Advising Roadmap](https://github.com/sandrofouche/AdvisingWiki/wiki/Advising-Roadmap).
 
+## Should Spring transfer be considered?
+
+Yes—when the institution and intended major accept Spring transfers. Spring can have a different capacity and applicant-pool situation from fall, but it is not automatically easier and should never be presented as a way to bypass selective-major or admission standards. Check the term-specific rules, course sequencing, financial aid, housing, and deadlines. See [Transfer Application Timeline: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline).
+
 ## When should an advisor make a support referral?
 
 Use [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources) and refer early to [Disability Support Services](https://www.montgomerycollege.edu/counseling-and-advising/disability-support-services/) when the student requests or appears to need accommodations or coordinated support.
