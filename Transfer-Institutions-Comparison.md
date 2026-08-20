@@ -8,11 +8,25 @@ Destination pages use the `Transfer-Destination-` filename prefix so they remain
 
 ## Research-informed destination discovery
 
-Use [CSRankings](https://csrankings.org/) when a student asks about additional four-year Computer Science destinations or wants to explore research strengths by area. Advisors can filter by country/region, research area, and time period, then use the results to generate institutions for further review.
+Students often begin with a familiar name—MIT, Harvard, Yale, or a school with “Technology” in its name—rather than an understanding of the program, specialty, transfer rules, or value proposition. Treat the named school as a starting point for questions, not as the conclusion of the conversation.
+
+Use [CSRankings](https://csrankings.org/) when a student asks about additional four-year Computer Science destinations or wants to explore research strengths by area. Advisors can filter by country/region, research area, and time period, then use the results to generate institutions for further review. This is particularly useful for showing that MIT is not automatically the best technical choice for every goal, that Carnegie Mellon and Stanford may belong in a national-reach CS conversation, and that a less famous institution may be especially strong in the student's intended area.
 
 CSRankings measures faculty publication activity at selected research conferences. It is a research-activity signal, not an undergraduate transfer-quality or student-outcomes ranking. Do not use it by itself to recommend a destination.
 
-For every institution identified through CSRankings, review transfer and major admission, MC course equivalencies, cost, location, completion time, undergraduate opportunities, and the current catalog. For methodology and limitations, see the [CSRankings FAQ](https://csrankings.org/faq). Record the date and filters used when the tool materially informs an advising recommendation.
+Pair CSRankings with the federal [College Scorecard](https://collegescorecard.ed.gov/) for an institutional- and program-level value conversation. Depending on the available data, Scorecard can help compare tuition, graduation and completion measures, program size, federal-loan debt, and earnings after completion. Those measures are useful context—not a verdict on a particular student's likely outcome. Check the cohort, field of study, time horizon, and data-suppression notes before comparing numbers. The [Scorecard documentation](https://collegescorecard.ed.gov/data/documentation/) explains important limits on its debt and earnings measures.
+
+For every institution identified through these tools, review transfer and major admission, MC course equivalencies, net cost and aid, location, completion time, undergraduate opportunities, and the current catalog. For CSRankings methodology and limits, see the [CSRankings FAQ](https://csrankings.org/faq). Record the date, filters, and sources used when a tool materially informs an advising recommendation.
+
+### Advisor prompts for a "big name" request
+
+Ask what the student actually wants from the destination: a particular CS specialty, undergraduate research, a large recruiting market, a residential experience, cost control, proximity to home, or simply a recognizable name. Then compare at least three plausible programs on the same criteria.
+
+For example, a student who assumes Virginia Tech must be stronger than the University of Maryland, College Park because it is a “Tech” school should be shown the evidence relevant to the student's intended area, total cost, and transfer pathway. UMD is a highly regarded CS destination in its own right; its official department materials describe substantial faculty research activity and current specialty strength. Do not turn this into a contest between brand names—help the student identify what they would actually receive for the additional tuition, travel, and time.
+
+### Harvard: a specific reality check
+
+Harvard should be treated as an extraordinary national-reach transfer application, not as the default definition of the “best” CS school. Harvard's own transfer office states that it admits only a very small Fall cohort—12 on average on its transfer page and 12–16 from more than 2,000 applicants in recent years—and does **not** admit Spring transfers. It also requires a clear academic need to transfer, strong college achievement, and faculty recommendations. A student may have sound non-CS reasons to apply, but the advisor should broaden the CS comparison by specialty and build a realistic set of destinations. See [Harvard's transfer-admissions information](https://college.harvard.edu/admissions/apply/transfer-applicants) before discussing current eligibility or deadlines.
 
 | Institution | Why discuss this destination with a student? | Wiki page |
 | --- | --- | --- |
