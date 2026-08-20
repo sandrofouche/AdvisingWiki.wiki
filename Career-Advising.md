@@ -19,6 +19,8 @@ Avoid promising that a particular credential, course, certification, or transfer
 
 Career goals can clarify a student's choice between a transfer-oriented AA, a focused certificate, or selected coursework. Use [Choosing an MC Program or Credential](https://github.com/sandrofouche/AdvisingWiki/wiki/Choosing-an-MC-Program-or-Credential), [MC Programs and Credentials](https://github.com/sandrofouche/AdvisingWiki/wiki/MC-Programs-and-Credentials), and [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites) to keep the plan academically coherent while discussing skills, projects, and preparation.
 
+When a student believes that LLMs make Computer Science unnecessary, use [Computer Science in the LLM Era](https://github.com/sandrofouche/AdvisingWiki/wiki/Computer-Science-in-the-LLM-Era) to frame AI as a changing engineering toolset rather than a reason to skip fundamentals.
+
 ### Transfer and post-baccalaureate planning
 
 When a student is choosing a destination or graduate pathway, use career interests as one factor among program fit, admission likelihood, cost, course requirements, and student circumstances. Continue with [Transfer and Destination Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-and-Destination-Planning) or [Post-Baccalaureate and Master's Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Post-Baccalaureate-and-Masters-Pathways); do not reduce the decision to a ranking or job-title claim.
@@ -55,5 +57,6 @@ At later advising checkpoints, ask whether a new career interest, internship, jo
  - [Job and Internship Timing: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Job-and-Internship-Timing)
  - [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources)
  - [Cybersecurity and AI Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/Cybersecurity-and-AI-Advising)
+ - [Computer Science in the LLM Era](https://github.com/sandrofouche/AdvisingWiki/wiki/Computer-Science-in-the-LLM-Era)
 
 Last reviewed: July 2026

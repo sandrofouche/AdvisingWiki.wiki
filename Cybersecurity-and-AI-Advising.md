@@ -2,6 +2,8 @@
 
 Students increasingly identify Cybersecurity or Artificial Intelligence as their goal. Treat both labels as starting points for clarification, not as complete program choices.
 
+For the complementary question—whether Computer Science still matters when LLMs can generate code—use [Computer Science in the LLM Era](https://github.com/sandrofouche/AdvisingWiki/wiki/Computer-Science-in-the-LLM-Era).
+
 ## Cybersecurity at MC
 
 MC's [Cybersecurity AAS](https://www.montgomerycollege.edu/academics/programs/cybersecurity/cybersecurity-aas-degree.html/1000) is primarily a career-oriented, applied program. It develops practical skills in security operations, networks, vulnerabilities, incident response, tools, and industry certifications. It can be an appropriate terminal or workforce credential for a student seeking entry-level cybersecurity employment.

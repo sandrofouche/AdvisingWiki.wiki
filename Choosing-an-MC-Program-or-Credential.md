@@ -52,6 +52,8 @@ Certificates generally do not replace the broad transfer preparation of an AA. B
 
 For students who say “cybersecurity” or “AI,” use [[Cybersecurity and AI Advising]] before selecting a program. These labels can describe very different technical, applied, human-centered, and employment goals.
 
+When a student argues that AI eliminates the need to learn CS, use [Computer Science in the LLM Era](https://github.com/sandrofouche/AdvisingWiki/wiki/Computer-Science-in-the-LLM-Era). The discussion should focus on judgment, verification, systems, and responsibility—not on whether a tool can generate a first draft of code.
+
 Do not require students to arrive with a precise definition of AI. The advising conversation should help them discover whether they are interested in programming, mathematics, data, applications, design, or social impact before a program is selected.
 
 Document the student's objective, the program selected, the alternatives discussed, and the transfer or employment source used to support the recommendation.

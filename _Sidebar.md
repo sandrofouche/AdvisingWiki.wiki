@@ -27,6 +27,7 @@
    - [Study Skills, Tutoring, and Coaching](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-Tutoring-and-Academic-Coaching)
    - [Academic Progress and Graduation](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Progress-Exceptions-and-Graduation)
    - [Cybersecurity and AI](https://github.com/sandrofouche/AdvisingWiki/wiki/Cybersecurity-and-AI-Advising)
+   - [CS in the LLM Era](https://github.com/sandrofouche/AdvisingWiki/wiki/Computer-Science-in-the-LLM-Era)
    - [Career Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising)
    - [Job and Internship Timing](https://github.com/sandrofouche/AdvisingWiki/wiki/Job-and-Internship-Timing)
    - [Student Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide)
