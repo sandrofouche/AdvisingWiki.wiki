@@ -11,7 +11,7 @@
 
 ## 2026-2027 placement reference
 
-The [2026-2027 Course Placement Sheet](https://raw.githubusercontent.com/wiki/sandrofouche/AdvisingWiki/resources/Course-Placement-Sheet-2026-2027.pdf) is retained with this wiki as a dated advisor reference. It is effective **Fall 2026** and was revised April 6, 2026. Use the current MC placement websites above for live process details, exceptions, and later revisions; do not treat a stored PDF as a substitute for the active institutional process.
+The [2026-2027 Course Placement Sheet](https://github.com/sandrofouche/AdvisingWiki/blob/main/resources/Course-Placement-Sheet-2026-2027.pdf) is retained with this wiki as a dated advisor reference. It is effective **Fall 2026** and was revised April 6, 2026. Use the current MC placement websites above for live process details, exceptions, and later revisions; do not treat a stored PDF as a substitute for the active institutional process.
 
 The original document is available through the link above rather than reproduced as a potentially incomplete image or transcription.
 
@@ -40,7 +40,7 @@ For an advisor planning a CS schedule, this has an immediate workload and sequen
 
 ### CHEM 131 direct placement
 
-CHEM 131 can be an important option for CS transfer students who need a sequential chemistry science requirement. The sheet provides multiple direct-placement routes, including combinations of MATH 117 assessment level with the ALEKS CHEM 131 Prep module (95% mastery) or CHEM 099, and higher-level math assessment with recent AP/Honors Chemistry or qualifying mathematics coursework. Because the alternatives depend on the student's exact assessment record and prior preparation, use the [source sheet](https://raw.githubusercontent.com/wiki/sandrofouche/AdvisingWiki/resources/Course-Placement-Sheet-2026-2027.pdf) rather than summarizing the rule from memory.
+CHEM 131 can be an important option for CS transfer students who need a sequential chemistry science requirement. The sheet provides multiple direct-placement routes, including combinations of MATH 117 assessment level with the ALEKS CHEM 131 Prep module (95% mastery) or CHEM 099, and higher-level math assessment with recent AP/Honors Chemistry or qualifying mathematics coursework. Because the alternatives depend on the student's exact assessment record and prior preparation, use the [source sheet](https://github.com/sandrofouche/AdvisingWiki/blob/main/resources/Course-Placement-Sheet-2026-2027.pdf) rather than summarizing the rule from memory.
 
 For questions, direct the student to [chemistry@montgomerycollege.edu](mailto:chemistry@montgomerycollege.edu) or the [Chemistry Department's current information](https://www.montgomerycollege.edu/academics/departments/chemistry-rockville/).
 
