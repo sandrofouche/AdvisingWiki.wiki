@@ -46,10 +46,11 @@ These examples illustrate why an unrelated bachelor's degree should trigger grad
 ### The George Washington University
 
  - [GWU Master of Science in Computer Science](https://graduate.engineering.gwu.edu/master-science-computer-science)
- - [GWU Master of Science in Applied Computer Science](https://cs.engineering.gwu.edu/master-science-applied-computer-science)
+ - [GWU Master of Science in Applied Computer Science](https://cs.engineering.gwu.edu/master-science-applied-computer-science) — hybrid, with primarily online instruction and required on-campus events
+ - [GWU online Master of Engineering in Artificial Intelligence and Machine Learning](https://online.engineering.gwu.edu/online-masters-artificial-intelligence-machine-learning)
  - [GWU Computer Science graduate FAQ](https://cs.engineering.gwu.edu/ms-frequently-asked-questions)
 
-GWU's Applied Computer Science information states that applicants may hold a bachelor's degree in any field but must demonstrate the specified programming preparation or equivalent coursework. GWU's Computer Science graduate materials also describe foundation and mathematical preparation. For an MC student, identify the exact deficiencies and ask GWU whether they should be completed before application or can be assigned as deficiency coursework.
+GWU's Applied Computer Science information states that applicants may hold a bachelor's degree in any field but must demonstrate the specified programming preparation or equivalent coursework. It is a hybrid program, not an entirely online option. GWU's fully online M.Eng. in Artificial Intelligence and Machine Learning is a distinct program; it generally expects a technical or quantitative bachelor's background, calculus, and statistics. GWU's Computer Science graduate materials also describe foundation and mathematical preparation. For an MC student, identify the exact deficiencies and ask GWU whether they should be completed before application or can be assigned as deficiency coursework.
 
 ### Georgia Institute of Technology
 
@@ -66,4 +67,4 @@ Record the rationale for the pathway selected, the target programs reviewed, the
 
 See [[MC Programs and Credentials]] for current MC programs, [[Course Planning and Prerequisites]] for sequencing, and [[Transfer Planning]] for destination research and verification.
 
-Last reviewed: July 2026
+Last reviewed: August 2026
