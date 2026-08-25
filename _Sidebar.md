@@ -1,6 +1,6 @@
 ## Advising Wiki
 
- - [Home](https://github.com/sandrofouche/AdvisingWiki/wiki/Home)
+ - [Start Here: Advising Triage](https://github.com/sandrofouche/AdvisingWiki/wiki/Home)
 
 ### All Advising
 
