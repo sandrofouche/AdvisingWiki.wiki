@@ -1,6 +1,8 @@
 # Start Here: Advising Triage
 
-This is an internal reference for Montgomery College faculty advisors supporting Computer Science and related computing students. Start every conversation with two questions: **“Where do you want to be in 5–10 years?”** and **“Where are you now?”** It is hard to point a student in the right direction without knowing both the intended destination and the starting point. Then follow the branch that best fits the main question for today's conversation. A student may need more than one branch.
+This is an internal reference for Montgomery College faculty advisors supporting Computer Science and related computing students. Start every conversation with two questions: **“Where do you want to be in 5–10 years?”** and **“Where are you now?”** It is hard to point a student in the right direction without knowing both the intended destination and the starting point.
+
+For an MC student, the answer to “Where are you now?” may already be visible in the [Student Academic Record (SAR)](https://appserv.montgomerycollege.edu/advising_portal/Report.aspx?role=a#) or [Starfish](https://montgomerycollege.starfishsolutions.com/starfish-ops). Review the record first, then confirm any uncertainty with the student. Follow the branch that best fits the main question for today's conversation; a student may need more than one branch.
 
 ```mermaid
 flowchart TD
