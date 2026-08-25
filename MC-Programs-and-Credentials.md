@@ -15,17 +15,16 @@ For the initial program-choice conversation, see [[Choosing an MC Program or Cre
 
 Official index: [MC Computer Science and Technologies](https://www.montgomerycollege.edu/academics/programs/computer-science-and-technologies/index.html)
 
-## Advising worksheets
+## Current Program Advising Guides
 
-Use the worksheet for planning and tracking only. It does not replace the current catalog, program advising guide, degree audit, or destination transfer review.
+MC phased out advising worksheets after the 2024-2025 catalog. Use the current catalog's printable Program Advising Guide for planning and tracking; it does not replace the degree audit or destination transfer review.
 
- - [Computer Science AA: 107 worksheet](https://www.montgomerycollege.edu/_documents/counseling-and-advising/advising-worksheets/current-catalog/107.pdf)
- - [Information Sciences and Systems AA: 109 worksheet](https://www.montgomerycollege.edu/_documents/counseling-and-advising/advising-worksheets/current-catalog/109.pdf)
- - [Computer Programming Certificate: 108 worksheet](https://www.montgomerycollege.edu/_documents/counseling-and-advising/advising-worksheets/current-catalog/108.pdf)
- - [Java Developer Certificate: 250 worksheet](https://www.montgomerycollege.edu/_documents/counseling-and-advising/advising-worksheets/current-catalog/250.pdf)
- - [Data Science AS: 416 worksheet](https://www.montgomerycollege.edu/_documents/counseling-and-advising/advising-worksheets/current-catalog/416.pdf) — the supplied local file name says “Programming Certificate,” but the worksheet itself is labeled Data Science AS.
+ - [Computer Science AA: 107 Program Advising Guide](https://catalog.montgomerycollege.edu/preview_degree_planner.php?catoid=22&poid=5251&returnto=4274&print)
+ - [Information Sciences and Systems AA: 109 Program Advising Guide](https://catalog.montgomerycollege.edu/preview_degree_planner.php?catoid=22&poid=5252&returnto=4274&print)
+ - [Computer Programming Certificate: 108 Program Advising Guide](https://catalog.montgomerycollege.edu/preview_degree_planner.php?catoid=22&poid=5253&returnto=4274&print)
+ - [Java Developer Certificate: 250 Program Advising Guide](https://catalog.montgomerycollege.edu/preview_degree_planner.php?catoid=22&poid=5321&returnto=4274&print)
 
-The [MC Advising Worksheets index](https://www.montgomerycollege.edu/degreeplanning) is the source for the current worksheet set and revised versions.
+The [MC Advising Worksheets index](https://www.montgomerycollege.edu/degreeplanning) records the retirement of worksheets and directs advisors to the current catalog guides. Data Science is maintained by separate faculty and is not covered by this advisor reference at present.
 
 ## Related computing programs
 
@@ -45,4 +44,4 @@ For career-direction or certification-value questions, use [Career Advising for 
 
 MC describes AA degrees as generally 60–70 credit credentials and certificates as shorter credentials of at least 12 credits; verify the current catalog for each specific program.
 
-Last reviewed: July 2026
+Last reviewed: August 2026

@@ -4,7 +4,7 @@ The Montgomery College Computer Science and Technologies AA, Computer Science ar
 
 Official program page: [Computer Science and Technologies AA](https://www.montgomerycollege.edu/academics/programs/computer-science-and-technologies/computer-science-technologies-aa-degree.html/1000)
 
-Planning worksheet: [Computer Science AA: 107](https://www.montgomerycollege.edu/_documents/counseling-and-advising/advising-worksheets/current-catalog/107.pdf)
+Current planning reference: [Computer Science AA: 107 Program Advising Guide](https://catalog.montgomerycollege.edu/preview_degree_planner.php?catoid=22&poid=5251&returnto=4274&print)
 
 ## Advisor planning principles
 
@@ -32,4 +32,4 @@ An MC course can satisfy an MC requirement without transferring as the same cour
 
 For the other credentials in the department, see [[MC Programs and Credentials]].
 
-Last reviewed: July 2026
+Last reviewed: August 2026

@@ -8,7 +8,7 @@ The Computer Science and Technologies AA, Information Sciences and Systems conce
  - [MC Computer Science and Information Systems transfer resources](https://www.montgomerycollege.edu/academics/programs/computer-science-and-technologies/transfer.html)
  - [Current MC catalog](https://catalog.montgomerycollege.edu/)
  - [ARTSYS Maryland transfer guides](https://artsys.usmd.edu/)
- - [Information Sciences and Systems AA: 109 advising worksheet](https://www.montgomerycollege.edu/_documents/counseling-and-advising/advising-worksheets/current-catalog/109.pdf)
+ - [Information Sciences and Systems AA: 109 Program Advising Guide](https://catalog.montgomerycollege.edu/preview_degree_planner.php?catoid=22&poid=5252&returnto=4274&print)
 
 ## Advising implications
 
@@ -23,4 +23,4 @@ The Computer Science and Technologies AA, Information Sciences and Systems conce
 
 If the student’s stated goal is “software engineer,” “data scientist,” “cybersecurity,” or “computer scientist,” clarify the intended role and target bachelor’s program before selecting the concentration. Similar job titles can require substantially different lower-division preparation.
 
-Last reviewed: July 2026
+Last reviewed: August 2026

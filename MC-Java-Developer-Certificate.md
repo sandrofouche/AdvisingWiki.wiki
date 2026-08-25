@@ -7,7 +7,7 @@ The Java Developer Certificate is a Java-focused certificate within MC’s Compu
  - [MC Java Developer Certificate](https://www.montgomerycollege.edu/academics/programs/computer-science-and-technologies/java-developer-certificate.html)
  - [MC Computer Science and Technologies program](https://www.montgomerycollege.edu/academics/programs/computer-science-and-technologies/index.html)
  - [Current MC catalog](https://catalog.montgomerycollege.edu/)
- - [Java Developer Certificate: 250 advising worksheet](https://www.montgomerycollege.edu/_documents/counseling-and-advising/advising-worksheets/current-catalog/250.pdf)
+ - [Java Developer Certificate: 250 Program Advising Guide](https://catalog.montgomerycollege.edu/preview_degree_planner.php?catoid=22&poid=5321&returnto=4274&print)
 
 ## Advising implications
 
@@ -28,4 +28,4 @@ The certificate can be appropriate for a focused programming goal, but it is not
  - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites)
  - [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning) when a student may apply Java coursework toward a destination plan
 
-Last reviewed: July 2026
+Last reviewed: August 2026
