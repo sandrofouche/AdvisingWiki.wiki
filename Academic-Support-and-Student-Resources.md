@@ -7,9 +7,9 @@ For immediate safety concerns, sexual-misconduct disclosures, behavioral concern
 ## Academic support
 
  - [Study Skills and Tutoring](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-and-Tutoring) — STSU courses, free tutoring, and advisor decision points
- - [MC Learning Centers](https://www2.montgomerycollege.edu/academics/support/learning-centers/) — free in-person and virtual tutoring, study space, workshops, computers, and learning support; use Starfish for current tutoring options
+ - [MC Learning Centers](https://www.montgomerycollege.edu/academics/support/learning-centers/index.html) — free in-person and virtual tutoring, study space, workshops, computers, and learning support; use Starfish for current tutoring options
  - [DSS Academic Support Centers and Tutoring](https://www.montgomerycollege.edu/counseling-and-advising/disability-support-services/dss-tutoring-services.html) — tutoring, study skills, assistive technology, and accommodations-related support
- - [Meet with a Counselor or Advisor](https://www2.montgomerycollege.edu/counseling-and-advising/meet-with-a-counselor-advisor.html)
+ - [Academic Advising and Planning](https://www.montgomerycollege.edu/counseling-and-advising/academic-advising-and-planning.html)
  - [Academic Advising and Planning](https://www.montgomerycollege.edu/counseling-and-advising/academic-advising-and-planning.html)
 
 ## Other resources
