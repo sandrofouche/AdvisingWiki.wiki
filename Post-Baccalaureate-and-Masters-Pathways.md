@@ -46,7 +46,7 @@ These examples illustrate why an unrelated bachelor's degree should trigger grad
 ### The George Washington University
 
  - [GWU Master of Science in Computer Science](https://graduate.engineering.gwu.edu/master-science-computer-science)
- - [GWU Master of Science in Applied Computer Science](https://graduate.engineering.gwu.edu/master-science-applied-computer-science)
+ - [GWU Master of Science in Applied Computer Science](https://cs.engineering.gwu.edu/master-science-applied-computer-science)
  - [GWU Computer Science graduate FAQ](https://cs.engineering.gwu.edu/ms-frequently-asked-questions)
 
 GWU's Applied Computer Science information states that applicants may hold a bachelor's degree in any field but must demonstrate the specified programming preparation or equivalent coursework. GWU's Computer Science graduate materials also describe foundation and mathematical preparation. For an MC student, identify the exact deficiencies and ask GWU whether they should be completed before application or can be assigned as deficiency coursework.
