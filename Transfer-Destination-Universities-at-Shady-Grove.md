@@ -8,7 +8,6 @@ The Universities at Shady Grove (USG) is a regional campus and transfer center, 
  - [USG program directory](https://shadygrove.usmd.edu/academics/degree-programs)
  - [UMBC-Shady Grove Computer Science](https://shadygrove.umbc.edu/program/computer-science/)
  - [UMD Information Science at Shady Grove](https://shadygrove.usmd.edu/academics/degree-programs/bs-information-science)
- - [USG Terp Transfer Partnership](https://shadygrove.usmd.edu/admissions-and-aid/usg-terp-transfer-partnership)
 
 ## Advising implications
 
@@ -52,4 +51,4 @@ USG can be a strong local alternative to College Park or Baltimore, but the advi
  - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Credit-Tools)
  - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Institutions-Comparison)
 
-Last reviewed: July 2026
+Last reviewed: August 2026
