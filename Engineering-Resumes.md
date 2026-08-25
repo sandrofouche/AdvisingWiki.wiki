@@ -1,4 +1,4 @@
-# Engineering Resumés: Advisor Use
+# Advising on Engineering Resumés
 
 Use this internal page when a computing or engineering-oriented student asks for help presenting coursework, projects, technical skills, and prior experience. The advisor's role is to help the student identify credible evidence, make an appropriate referral for document review, and share the student-facing guide below. Do not write the resumé for the student or certify that it will produce an interview.
 

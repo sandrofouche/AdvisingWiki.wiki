@@ -1,4 +1,4 @@
-# Transfer Application Timeline: Advisor Use
+# Transfer Application Timeline
 
 > **Preliminary landing page.** This is a planning framework, not a list of institutional deadlines. It needs expansion with recurring MC and destination-specific application practices. Every destination, major, entry term, and aid program has its own current requirements.
 
@@ -57,7 +57,7 @@ Verify that the student's final MC schedule advances both graduation and the des
 
  - [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning)
  - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Credit-Tools)
- - [Destination Planning Grid: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Destination-Planning-Grid)
+ - [Transfer Destination Planning Grid](https://github.com/sandrofouche/AdvisingWiki/wiki/Destination-Planning-Grid)
  - [Academic Progress, Exceptions, and Graduation](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Progress-Exceptions-and-Graduation)
 
 Last reviewed: July 2026

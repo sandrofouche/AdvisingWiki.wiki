@@ -22,7 +22,7 @@ Towson University is a Maryland public transfer destination with separate underg
 
 Towson lists an [MC umbrella transfer agreement](https://www.towson.edu/admissions/undergrad/transfer/community-college-partnerships/agreements.html) within its 2+2 partnership structure. It is useful as a planning and escalation resource, but the current public list does not show a separate MC-to-CS 2+2 guide. Use the agreement, ARTSYS, and the intended Towson degree together; do not represent the umbrella agreement as a guaranteed Computer Science admission or course-placement outcome.
 
-See [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) for the broader comparison.
+See [Transfer Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) for the broader comparison.
 
 ## MC course planning
 

@@ -1,4 +1,4 @@
-# Advisor Reference: Course Planning and Prerequisites
+# Course Planning and Prerequisites
 
 Computer Science courses form a sequence. An advising plan should account for prerequisites, placement level, workload, catalog year, and transfer requirements together.
 

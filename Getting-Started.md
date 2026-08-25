@@ -1,4 +1,4 @@
-# Advising Intake: Getting Started
+# Starting an Advising Conversation
 
 Use these prompts during an advising appointment or intake review. Select only the questions relevant to the student’s situation.
 

@@ -1,4 +1,4 @@
-# Academic Progress, Exceptions, and Graduation: Advisor Use
+# Academic Progress, Exceptions, and Graduation
 
 > **Preliminary landing page.** This page identifies the main advising checkpoints and referral boundaries. It needs expansion with department-specific practices, current Records and Registration procedures, and faculty input. Verify the current catalog, academic calendar, degree evaluation, and office instructions before advising a student to act.
 
@@ -33,7 +33,7 @@ After the graduation application, the official evaluation—not an informal advi
 
  - [Department Contacts and Forms](https://github.com/sandrofouche/AdvisingWiki/wiki/Department-Contacts-and-Forms)
  - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites)
- - [Transfer Application Timeline: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline)
- - [Advisor Referral and Escalation Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation)
+ - [Transfer Application Timeline](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline)
+ - [When to Refer or Escalate](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation)
 
 Last reviewed: July 2026

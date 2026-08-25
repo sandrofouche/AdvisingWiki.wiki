@@ -1,15 +1,15 @@
-# Start Here: Advising Triage
+# Start Here: Advisor Conversation Guide
 
 This is an internal reference for Montgomery College faculty advisors supporting Computer Science and related computing students. After checking for an urgent concern, start every conversation with two questions: **“Where do you want to be in 5–10 years?”** and **“Where are you now?”** It is hard to point a student in the right direction without knowing both the intended destination and the starting point.
 
-For an MC student, the answer to “Where are you now?” may already be visible in the [Student Academic Record (SAR)](https://appserv.montgomerycollege.edu/advising_portal/Report.aspx?role=a#) or [Starfish](https://montgomerycollege.starfishsolutions.com/starfish-ops). Review the record first, then confirm any uncertainty with the student. Open the questions below in order; a student may need more than one destination page.
+For an MC student, the answer to “Where are you now?” may already be visible in the [Student Academic Record (SAR)](https://appserv.montgomerycollege.edu/advising_portal/Report.aspx?role=a#) or [Starfish](https://montgomerycollege.starfishsolutions.com/starfish-ops). Review the record first, then confirm any uncertainty with the student. Use the questions below as a guide, not a script; a student may need more than one destination page.
 
-## Choose the next page
+## Find the right starting point
 
 <details open>
 <summary><strong>1. Is there an immediate safety, well-being, conduct, or urgent referral concern?</strong></summary>
 
-- **Yes:** Start with [Advisor Referral and Escalation](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation).
+- **Yes:** Start with [When to Refer or Escalate](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation).
 - **No:** Go to **Question 2**.
 
 For ordinary contacts, forms, and quick prompts, use [All Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/All-Advising). For SAR, Starfish, Program Advising Guides, GEIR, and placement resources, use [Advisor Quick Links](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Quick-Links).

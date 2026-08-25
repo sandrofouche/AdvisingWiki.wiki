@@ -1,4 +1,4 @@
-# Destination Planning Grid: Advisor Use
+# Transfer Destination Planning Grid
 
 > **Preliminary landing page.** This page is a compact planning aid, not a replacement for the destination pages or official sources. The starter rows need expansion, source dates, and faculty review before they should be treated as a comprehensive destination matrix.
 
@@ -35,6 +35,6 @@ The grid should explain why each course is being recommended: destination requir
  - [Transfer Institutions Comparison](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Institutions-Comparison)
  - [Transfer Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Planning)
  - [Transfer Credit Tools](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Credit-Tools)
- - [Transfer Application Timeline: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline)
+ - [Transfer Application Timeline](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline)
 
 Last reviewed: July 2026

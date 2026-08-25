@@ -1,4 +1,4 @@
-# Advisor Reference: Transfer Planning
+# Transfer Planning
 
 Start transfer planning early. For advising purposes, treat destination admission, major admission, course equivalencies, and articulation agreements as separate questions.
 

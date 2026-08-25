@@ -20,7 +20,7 @@ The University of Maryland Eastern Shore (UMES) is a Maryland public HBCU. Inclu
 
 UMES states that its direct-transfer arrangements with Maryland community colleges provide automatic admission and transfer of college-level C-or-better credit, up to 70 credits. This makes UMES worth discussing as a potentially efficient public-university completion route when the academic program and campus setting fit the student.
 
-Do not confuse the admission/credit policy with a major-specific course guarantee. Confirm the intended UMES computing program, its current curriculum, and how the student's MC courses will apply. See [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs).
+Do not confuse the admission/credit policy with a major-specific course guarantee. Confirm the intended UMES computing program, its current curriculum, and how the student's MC courses will apply. See [Transfer Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs).
 
 ## MC course planning
 

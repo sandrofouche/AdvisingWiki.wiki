@@ -7,7 +7,7 @@ Use this section for a student who is exploring MC, has recently applied or enro
  - [Placement and First Registration](https://github.com/sandrofouche/AdvisingWiki/wiki/Placement-and-First-Registration) — current placement sources, first programming, and first-term scheduling checks
  - [Choosing an MC Program or Credential](https://github.com/sandrofouche/AdvisingWiki/wiki/Choosing-an-MC-Program-or-Credential) — first program-selection conversation
 
-## Advisor handoff
+## What to do next
 
 Once the student has selected a program and registered, continue in [Current MC Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Current-MC-Students). If the student already holds a bachelor’s degree or is returning after substantial prior education, use [Returning and Post-Baccalaureate Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Returning-and-Post-Baccalaureate-Students) instead of defaulting to a new associate-degree plan.
 

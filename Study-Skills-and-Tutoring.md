@@ -1,4 +1,4 @@
-# Study Skills and Tutoring: Advisor Use
+# Study Skills and Tutoring Support
 
 Use this page when a student needs stronger study habits, time management, academic confidence, tutoring, or other academic support. Do not assume that a poor grade means the student lacks ability; identify the actual barrier—course content, work hours, organization, reading, test preparation, mathematics confidence, technology, personal circumstances, or an overloaded schedule.
 
@@ -34,6 +34,6 @@ For STEM and computing coursework, check the current subject and campus schedule
  - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites)
  - [Placement and First Registration](https://github.com/sandrofouche/AdvisingWiki/wiki/Placement-and-First-Registration)
  - [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources)
- - [Advisor Referral and Escalation Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation)
+ - [When to Refer or Escalate](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation)
 
 Last reviewed: August 2026

@@ -17,7 +17,7 @@ UMD's [Computing Majors](https://studentsuccess.umd.edu/computing-majors) resour
 
 [MTAP](https://admissions.umd.edu/apply/maryland-transfer-advantage-program) is available to eligible MC students and is worth discussing early. It provides a guaranteed **university-admission** pathway when the student completes the published requirements, including the required credit/degree milestone, fundamental English and mathematics, GPA standard, and early-action transfer application. It also offers transfer advising and limited discounted UMD summer/winter enrollment.
 
-Do not present MTAP as a CS-admission solution. It does not guarantee entry to the CS LEP, Computer Engineering, Information Systems, or another selective program. Students with a previously earned bachelor's degree are not eligible. See [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) for the current high-level screening points.
+Do not present MTAP as a CS-admission solution. It does not guarantee entry to the CS LEP, Computer Engineering, Information Systems, or another selective program. Students with a previously earned bachelor's degree are not eligible. See [Transfer Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) for the current high-level screening points.
 
 ## If Computer Science admission is not available
 

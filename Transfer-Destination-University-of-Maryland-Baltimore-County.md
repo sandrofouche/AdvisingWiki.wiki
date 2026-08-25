@@ -35,7 +35,7 @@ Computer Science/ Pre-Computer Science majors are permitted two attempts in cour
 
 UMBC’s [Transfer Student Alliance](https://umbc.edu/admissions/undergraduate/transfer-students/tsa/) is comparable to College Park's MTAP program for eligible MC students who plan to earn an associate degree before transfer. It can provide pre-transfer access and, after its published degree, GPA, timeline, and application conditions are met, guaranteed UMBC admission and other transition benefits. The [UMBC–MC partnership page](https://umbc.edu/admissions/undergraduate/transfer-students/community-college-partnerships/) also lists an MC A.A. Computer Science to UMBC B.S. Computer Science articulation agreement.
 
-Both are university/pathway advantages, not a substitute for the CS major rules. A TSA student can still enter as Pre-Computer Science and must meet the CS gateway and residency requirements. Screen the student early against the current TSA conditions and the intended UMBC campus; see [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs).
+Both are university/pathway advantages, not a substitute for the CS major rules. A TSA student can still enter as Pre-Computer Science and must meet the CS gateway and residency requirements. Screen the student early against the current TSA conditions and the intended UMBC campus; see [Transfer Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs).
 
 ## MC course planning
 

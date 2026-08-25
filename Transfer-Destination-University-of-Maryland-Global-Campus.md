@@ -25,7 +25,7 @@ Use the MC degree audit and the current UMGC program requirements together. Pres
 
 [Degree Destination: MC to UMGC](https://www.umgc.edu/business-partners/community-college/montgomery-college) is an MC-specific dual-admission program. The current instructions call for the program release form before the student completes 45 MC credits. It provides co-advising, an application-fee waiver, and a planned junior transfer route after the associate degree. This is especially worth raising with students who need an online or working-adult-friendly completion plan.
 
-The program does not decide how individual MC courses apply to UMGC Computer Science, Software Development and Security, Information Technology, or Cybersecurity. Use the degree plan and transfer evaluation as well. See [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs).
+The program does not decide how individual MC courses apply to UMGC Computer Science, Software Development and Security, Information Technology, or Cybersecurity. Use the degree plan and transfer evaluation as well. See [Transfer Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs).
 
 ## MC course planning
 

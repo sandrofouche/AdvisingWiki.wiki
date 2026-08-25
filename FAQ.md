@@ -1,4 +1,4 @@
-# Advisor Quick Reference
+# Common Advising Questions
 
 ## Does a student need prior programming experience?
 
@@ -22,7 +22,7 @@ Review before first registration, before major prerequisite sequences, after rou
 
 ## Should Spring transfer be considered?
 
-Yes—when the institution and intended major accept Spring transfers. Spring can have a different capacity and applicant-pool situation from fall, but it is not automatically easier and should never be presented as a way to bypass selective-major or admission standards. Check the term-specific rules, course sequencing, financial aid, housing, and deadlines. See [Transfer Application Timeline: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline).
+Yes—when the institution and intended major accept Spring transfers. Spring can have a different capacity and applicant-pool situation from fall, but it is not automatically easier and should never be presented as a way to bypass selective-major or admission standards. Check the term-specific rules, course sequencing, financial aid, housing, and deadlines. See [Transfer Application Timeline](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline).
 
 ## When should an advisor make a support referral?
 

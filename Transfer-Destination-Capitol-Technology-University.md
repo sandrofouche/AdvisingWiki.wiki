@@ -19,7 +19,7 @@ Obtain a current transfer-credit evaluation and confirm the intended bachelor's 
 
 Capitol Tech’s current [MC partnership page](https://www.captechu.edu/about-capitol/capitol-partners/community-colleges/montgomery-college) identifies a B.S. Cybersecurity articulation agreement. It may be useful for the named cybersecurity route, but it is not a general MC CS A.A.-to-Capitol Computer Science guarantee. Confirm the student’s MC program, intended Capitol degree, current agreement, and total cost before treating the pathway as a reason to select a course.
 
-See [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) for the distinction between a named articulation route and a broad transfer program.
+See [Transfer Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) for the distinction between a named articulation route and a broad transfer program.
 
 ## MC course planning
 

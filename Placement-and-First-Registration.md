@@ -1,4 +1,4 @@
-# Advisor Checkpoints: Placement and First Registration
+# Placement and First Registration
 
 ## Placement review
 

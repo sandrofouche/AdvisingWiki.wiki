@@ -1,4 +1,4 @@
-# Job and Internship Timing: Advisor Use
+# Planning Ahead for Jobs and Internships
 
 Use this page when a student wants a job, internship, co-op, research role, or first full-time position by a particular term. The central advising message is simple: **start early, apply early, and keep applying.** Do not let a student treat the semester immediately before the job starts as the beginning of the search.
 
@@ -43,7 +43,7 @@ Recruiting calendars change by employer and field. Use these examples to reinfor
 ## Related advisor references
 
  - [Career Advising for Computing Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising)
- - [Engineering Resumés: Advisor Use](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resumes)
+ - [Advising on Engineering Resumés](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resumes)
  - [Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide) — student-facing resource
  - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites)
 

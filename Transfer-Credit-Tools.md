@@ -2,7 +2,7 @@
 
 Use these tools to plan courses before transfer. They are evaluation aids, not guarantees that a course will satisfy a destination major requirement. Record the date searched, the course number and title, the result, and any notes about grade, catalog year, campus, or program.
 
-For formal admission, co-advising, scholarship, or transfer-credit pathways, see [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs). A pathway benefit and a course-equivalency result answer different questions.
+For formal admission, co-advising, scholarship, or transfer-credit pathways, see [Transfer Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs). A pathway benefit and a course-equivalency result answer different questions.
 
 ## Maryland-wide and MC resources
 

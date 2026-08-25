@@ -21,7 +21,7 @@ Bowie State University is a Maryland public HBCU with an ABET-accredited B.S. in
 
 Bowie’s [MC partnership list](https://bowiestate.edu/admissions-and-aid/undergraduate-admissions/transfer-admissions/transfer-admissions-partnerships.php) includes an articulation agreement for MC Computer Science Technology, Computer and Network Security. This can be useful for a student actually enrolled in that named MC cybersecurity program. It should not be used to imply that a student seeking a traditional CS transfer should leave the MC CS A.A. path, or that the agreement guarantees placement into Bowie’s B.S. Computer Science.
 
-See [Transfer-Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) for the larger pathway comparison.
+See [Transfer Advantage Programs and MC-Specific Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Advantage-Programs) for the larger pathway comparison.
 
 ## MC course planning
 

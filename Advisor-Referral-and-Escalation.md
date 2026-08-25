@@ -1,4 +1,4 @@
-# Advisor Referral and Escalation Guide
+# When to Refer or Escalate
 
 Use this page when an advising conversation moves beyond ordinary academic planning. This is a routing guide, not a substitute for College policy, emergency procedures, or professional judgment. Do not investigate, diagnose, promise confidentiality, or decide whether a report is substantiated. Use the official MC process and consult an appropriate supervisor or College office when unsure.
 

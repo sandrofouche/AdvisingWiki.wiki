@@ -1,4 +1,4 @@
-# Transfer-Advantage Programs and MC-Specific Pathways
+# Transfer Advantage Programs and MC-Specific Pathways
 
 Use this page when an MC student has identified a destination early enough to benefit from a formal transfer program, dual admission arrangement, or published MC-to-destination pathway.
 
