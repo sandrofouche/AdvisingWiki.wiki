@@ -6,7 +6,7 @@ For immediate safety concerns, sexual-misconduct disclosures, behavioral concern
 
 ## Academic support
 
- - [Study Skills, Tutoring, and Academic Coaching](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-Tutoring-and-Academic-Coaching) — STSU courses, free tutoring, academic coaching, and advisor decision points
+ - [Study Skills and Tutoring](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-and-Tutoring) — STSU courses, free tutoring, and advisor decision points
  - [MC Learning Centers](https://www2.montgomerycollege.edu/academics/support/learning-centers/) — free in-person and virtual tutoring, study space, workshops, computers, and learning support; use Starfish for current tutoring options
  - [DSS Academic Support Centers and Tutoring](https://www.montgomerycollege.edu/counseling-and-advising/disability-support-services/dss-tutoring-services.html) — tutoring, study skills, assistive technology, and accommodations-related support
  - [Meet with a Counselor or Advisor](https://www2.montgomerycollege.edu/counseling-and-advising/meet-with-a-counselor-advisor.html)
@@ -31,10 +31,10 @@ When making a referral, provide the student with the office’s current contact 
 
  - [Placement and First Registration](https://github.com/sandrofouche/AdvisingWiki/wiki/Placement-and-First-Registration) — first-programming readiness and early scheduling concerns
  - [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites) — workload, sequence, and CMSC 140/CMSC 226 guidance
- - [Study Skills, Tutoring, and Academic Coaching](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-Tutoring-and-Academic-Coaching) — study habits, time management, tutoring, and coaching
+ - [Study Skills and Tutoring](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-and-Tutoring) — study habits, time management, and tutoring
  - [Career Advising for Computing Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising) — career-direction prompts, resumé guidance, and career-services referrals
  - [Engineering Resumé Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Engineering-Resume-Guide) — student-facing technical resumé resource
  - [Advisor Quick Reference](https://github.com/sandrofouche/AdvisingWiki/wiki/FAQ) — fast referral and escalation prompts
  - [Advisor Referral and Escalation Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation) — sensitive and non-routine referral routes
 
-Last reviewed: July 2026
+Last reviewed: August 2026

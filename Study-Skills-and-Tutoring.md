@@ -1,6 +1,6 @@
-# Study Skills, Tutoring, and Academic Coaching: Advisor Use
+# Study Skills and Tutoring: Advisor Use
 
-Use this page when a student needs stronger study habits, time management, academic confidence, tutoring, or structured academic support. Do not assume that a poor grade means the student lacks ability; identify the actual barrier—course content, work hours, organization, reading, test preparation, mathematics confidence, technology, personal circumstances, or an overloaded schedule.
+Use this page when a student needs stronger study habits, time management, academic confidence, tutoring, or other academic support. Do not assume that a poor grade means the student lacks ability; identify the actual barrier—course content, work hours, organization, reading, test preparation, mathematics confidence, technology, personal circumstances, or an overloaded schedule.
 
 ## Student Success (STSU) courses
 
@@ -18,19 +18,15 @@ MC also lists STSU 101 for international students, STSU 102 for mindfulness and 
 
 ## Tutoring and Learning Centers
 
-Refer students to the [MC Learning Centers](https://www2.montgomerycollege.edu/academics/support/learning-centers/) early, not only after a failed exam. Learning Centers provide free discipline-specific support, tutoring, study spaces, workshops, computers and software, and other academic resources. Students can use **Starfish** to find tutoring appointments, meet with a tutor in person or online, or receive feedback; current options vary by course, campus, and term.
+Refer students to the [MC Learning Centers](https://www.montgomerycollege.edu/academics/support/learning-centers/index.html) early, not only after a failed exam. Learning Centers provide free discipline-specific support, tutoring, study spaces, workshops, computers and software, and other academic resources. Students can use **Starfish** to find tutoring appointments, meet with a tutor in person or online, or receive feedback; current options vary by course, campus, and term.
 
-For STEM and computing coursework, check the current subject and campus schedules. MC's Learning Center information identifies both virtual and in-person support, and the [Ackerman STEM Learning Center](https://www.montgomerycollege.edu/academics/support/learning-centers/ackerman-learning-center-rockville/index.html) specifically directs students to virtual tutoring through Starfish or walk-in STEM tutoring. When a center is closed or no appointment is available, MC also identifies [Brainfuse](https://www2.montgomerycollege.edu/academics/support/learning-centers/) as on-demand online tutoring.
-
-## Academic coaching
-
-The [Achieving the Promise Academy](https://www2.montgomerycollege.edu/academics/support/achieving-the-promise-academy/) offers free academic coaching for registered credit and workforce-development students. Coaching can help a student identify barriers, build on strengths, set an academic plan, and stay connected to support resources.
+For STEM and computing coursework, check the current subject and campus schedules. MC's Learning Center information identifies both virtual and in-person support, and the [Ackerman STEM Learning Center](https://www.montgomerycollege.edu/academics/support/learning-centers/ackerman-learning-center-rockville/index.html) specifically directs students to virtual tutoring through Starfish or walk-in STEM tutoring. When a center is closed or no appointment is available, MC also identifies [Brainfuse](https://www.montgomerycollege.edu/academics/support/learning-centers/index.html) as on-demand online tutoring.
 
 ## Advisor decision points
 
- - Refer to tutoring for a specific course-content need; refer to STSU or coaching when the obstacle is broader study practice, time management, confidence, or academic habits.
+ - Refer to tutoring for a specific course-content need; discuss an STSU course when the obstacle is broader study practice, time management, confidence, or academic habits.
  - Pair the referral with a realistic schedule adjustment when work, family obligations, or a heavy course load are the actual problem.
- - Do not treat an STSU course, tutoring, or coaching as a substitute for disability accommodations, personal counseling, or emergency/basic-needs support when those are the relevant issues.
+ - Do not treat an STSU course or tutoring as a substitute for disability accommodations, personal counseling, or emergency/basic-needs support when those are the relevant issues.
  - Record the referral and ask about the result at the next advising checkpoint.
 
 ## Related advisor references
@@ -40,4 +36,4 @@ The [Achieving the Promise Academy](https://www2.montgomerycollege.edu/academics
  - [Academic Support and Student Resources](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Support-and-Student-Resources)
  - [Advisor Referral and Escalation Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation)
 
-Last reviewed: July 2026
+Last reviewed: August 2026

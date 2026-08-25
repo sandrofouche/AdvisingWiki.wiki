@@ -24,7 +24,7 @@
    - [Program or Credential Choice](https://github.com/sandrofouche/AdvisingWiki/wiki/Choosing-an-MC-Program-or-Credential)
    - [MC Programs and Credentials](https://github.com/sandrofouche/AdvisingWiki/wiki/MC-Programs-and-Credentials)
    - [Course Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites)
-   - [Study Skills, Tutoring, and Coaching](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-Tutoring-and-Academic-Coaching)
+   - [Study Skills and Tutoring](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-and-Tutoring)
    - [Academic Progress and Graduation](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Progress-Exceptions-and-Graduation)
    - [Cybersecurity and AI](https://github.com/sandrofouche/AdvisingWiki/wiki/Cybersecurity-and-AI-Advising)
    - [CS in the LLM Era: Advisor Guide](https://github.com/sandrofouche/AdvisingWiki/wiki/Computer-Science-in-the-LLM-Era)
