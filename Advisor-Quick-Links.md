@@ -6,6 +6,7 @@ Use this page for the resources most commonly needed during an advising conversa
 
  - [Student Academic Record (SAR)](https://appserv.montgomerycollege.edu/advising_portal/Report.aspx?role=a#) — review the student's academic record and current standing.
  - [Starfish](https://montgomerycollege.starfishsolutions.com/starfish-ops) — review advising information and maintain the working degree plan.
+ - [Degree Works](https://dwpublic.glb.montgomerycollege.edu/RespDashboard/) — review the degree audit; confirm how the audit should be used in the current advising workflow.
 
 ## Current Program Advising Guides
 
