@@ -30,7 +30,6 @@ Use Starfish for the working degree plan, Degree Works for the degree audit, and
 Use the current [MC General Education Program](https://www.montgomerycollege.edu/academics/general-education-program/index.html) page and its year-specific course lists when selecting ARTD, HUMD, BSSD, NSLD, NSND, GEIR, or GEEL courses. The page explains that students may follow the General Education requirements for the year they first enrolled or choose the current academic year, while incomplete requirements should be selected from the current year's list.
 
  - [Current 2026-2027 General Education course list](https://www.montgomerycollege.edu/_documents/academics/general-education-program/2026-2027-general-education-course-list.pdf)
- - [2026-2027 General Education course list (wiki copy)](https://raw.githubusercontent.com/sandrofouche/AdvisingWiki.wiki/master/resources/2026-2027-General-Education-Course-List.pdf) — dated advisor reference
  - [2025-2026 General Education course list](https://www.montgomerycollege.edu/_documents/academics/general-education-program/2025-2026-general-education-course-list.pdf)
 
 Do not rely on a saved or printed GEIR list without checking the applicable catalog year and the current MC General Education page.
