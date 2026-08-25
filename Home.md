@@ -42,44 +42,37 @@ Review [SAR](https://appserv.montgomerycollege.edu/advising_portal/Report.aspx?r
 </details>
 
 <details>
-<summary><strong>6. Is the student close to completing an MC credential?</strong></summary>
+<summary><strong>6. Does the student need to choose or change an MC program, degree, or certificate?</strong></summary>
 
-- **Yes:** Review [Academic Progress, Exceptions, and Graduation](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Progress-Exceptions-and-Graduation), then go to **Question 7**.
+- **Yes:** Start with [Choosing an MC Program or Credential](https://github.com/sandrofouche/AdvisingWiki/wiki/Choosing-an-MC-Program-or-Credential), then go to **Question 7** if another planning issue remains.
 - **No:** Go to **Question 7**.
 </details>
 
 <details>
-<summary><strong>7. Is the student planning to transfer within the next academic year?</strong></summary>
+<summary><strong>7. Does the student need help with course planning, registration, placement, academic difficulty, or support?</strong></summary>
 
-- **Yes:** Review [Transfer Application Timeline](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline), then go to **Question 8** for the remaining planning topic.
+- **Yes:** Start with [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites), with [Study Skills and Tutoring Support](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-and-Tutoring) when appropriate. Then go to **Question 8** if another planning issue remains.
 - **No:** Go to **Question 8**.
 </details>
 
 <details>
-<summary><strong>8. Does the student need to choose or change an MC program, degree, or certificate?</strong></summary>
+<summary><strong>8. Does the student need career, internship, job-search, resumé, or project guidance?</strong></summary>
 
-- **Yes:** Start with [Choosing an MC Program or Credential](https://github.com/sandrofouche/AdvisingWiki/wiki/Choosing-an-MC-Program-or-Credential), then go to **Question 9** if another planning issue remains.
+- **Yes:** Start with [Career Advising for Computing Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising), then go to **Question 9** if another planning issue remains.
 - **No:** Go to **Question 9**.
 </details>
 
 <details>
-<summary><strong>9. Does the student need help with course planning, registration, placement, academic difficulty, or support?</strong></summary>
+<summary><strong>9. Does the student need transfer planning?</strong></summary>
 
-- **Yes:** Start with [Course Planning and Prerequisites](https://github.com/sandrofouche/AdvisingWiki/wiki/Course-Planning-and-Prerequisites), with [Study Skills and Tutoring](https://github.com/sandrofouche/AdvisingWiki/wiki/Study-Skills-and-Tutoring) when appropriate. Then go to **Question 10** if another planning issue remains.
+- **Yes:** Start with [Transfer and Destination Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-and-Destination-Planning) for destination selection, major requirements, transfer credit, or destination-sensitive electives. If the student plans to apply within the next academic year, also use [Transfer Application Timeline](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-Application-Timeline). Then go to **Question 10**.
 - **No:** Go to **Question 10**.
 </details>
 
 <details>
-<summary><strong>10. Does the student need career, internship, job-search, resumé, or project guidance?</strong></summary>
+<summary><strong>10. Is the student close to completing an MC credential?</strong></summary>
 
-- **Yes:** Start with [Career Advising for Computing Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Career-Advising), then go to **Question 11** if another planning issue remains.
-- **No:** Go to **Question 11**.
-</details>
-
-<details>
-<summary><strong>11. Does the student need transfer-destination, transfer-credit, or destination-sensitive elective guidance?</strong></summary>
-
-- **Yes:** Start with [Transfer and Destination Planning](https://github.com/sandrofouche/AdvisingWiki/wiki/Transfer-and-Destination-Planning).
+- **Yes:** Review [Academic Progress, Exceptions, and Graduation](https://github.com/sandrofouche/AdvisingWiki/wiki/Academic-Progress-Exceptions-and-Graduation) before the advising conversation closes.
 - **No:** Check [All Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/All-Advising) or [Advisor Quick Links](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Quick-Links) for another topic or resource.
 </details>
 
