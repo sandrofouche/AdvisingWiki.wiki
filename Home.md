@@ -1,21 +1,23 @@
 # Start Here: Advising Triage
 
-This is an internal reference for Montgomery College faculty advisors supporting Computer Science and related computing students. Start with the student's immediate situation, then follow the branch that best fits the main question for today's conversation. A student may need more than one branch.
+This is an internal reference for Montgomery College faculty advisors supporting Computer Science and related computing students. Start every conversation with two questions: **“Where do you want to be in 5–10 years?”** and **“Where are you now?”** It is hard to point a student in the right direction without knowing both the intended destination and the starting point. Then follow the branch that best fits the main question for today's conversation. A student may need more than one branch.
 
 ```mermaid
 flowchart TD
-    A([Start an advising conversation]) --> B{Is there an urgent, sensitive,<br/>or out-of-scope issue?}
-    B -->|Yes| C[Referral and Escalation]
-    B -->|No| D{Does the student already hold a bachelor's degree<br/>or need to return after a substantial gap?}
-    D -->|Yes| E[Returning and Post-Baccalaureate]
-    D -->|No| F{Is the student prospective, new to MC,<br/>or planning first registration?}
-    F -->|Yes| G[Prospective and New Students]
-    F -->|No| H{What is the main question today?}
-    H -->|Program or credential choice| I[MC Program and Credential Choice]
-    H -->|Course load, placement, progress, or academic support| J[Course Planning and Support]
-    H -->|Career, job, internship, resumé, or projects| K[Career Advising]
-    H -->|Transfer, destination, or destination-sensitive electives| L[Transfer and Destination Planning]
-    H -->|Cybersecurity, AI, or the continuing value of CS| M[Cybersecurity and AI Advising]
+    A([Start an advising conversation]) --> B[Where do you want to be<br/>in 5–10 years?]
+    B --> C[Where are you now?<br/>Prior education, preparation, and circumstances]
+    C --> D{Is there an urgent, sensitive,<br/>or out-of-scope issue?}
+    D -->|Yes| E[Referral and Escalation]
+    D -->|No| F{Does the student already hold a bachelor's degree<br/>or need to return after a substantial gap?}
+    F -->|Yes| G[Returning and Post-Baccalaureate]
+    F -->|No| H{Is the student prospective, new to MC,<br/>or planning first registration?}
+    H -->|Yes| I[Prospective and New Students]
+    H -->|No| J{What is the main question today?}
+    J -->|Program or credential choice| K[MC Program and Credential Choice]
+    J -->|Course load, placement, progress, or academic support| L[Course Planning and Support]
+    J -->|Career, job, internship, resumé, or projects| M[Career Advising]
+    J -->|Transfer, destination, or destination-sensitive electives| N[Transfer and Destination Planning]
+    J -->|Cybersecurity, AI, or the continuing value of CS| O[Cybersecurity and AI Advising]
 ```
 
 ## Follow the branch
