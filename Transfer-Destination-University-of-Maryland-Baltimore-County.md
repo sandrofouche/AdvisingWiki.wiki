@@ -6,7 +6,7 @@ Official sources:
 
  - [UMBC Computer Science transfer information](https://www.csee.umbc.edu/undergraduate/computer-science-bs/transfer-information/)
  - [UMBC Computer Science program of study](https://userpages.cs.umbc.edu/ugrad/cmsc/index.shtml)
- - [UMBC transfer admission](https://admissions.umbc.edu/transfer/)
+ - [UMBC transfer admission](https://umbc.edu/admissions/undergraduate/transfer-students/how-to-apply/)
  - [UMBC Transfer Central and course-planning resources](https://umbc.edu/admissions/undergraduate/transferring-coursework-to-umbc/)
 
 ## Key advising points
