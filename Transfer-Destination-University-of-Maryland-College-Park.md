@@ -27,7 +27,7 @@ Discuss these possibilities when they match the student's goals:
 
  - [Information Science (BSIS)](https://ischool.umd.edu/academics/undergraduate/) — combines programming, databases, information systems, data analytics, design, and organizational/social-context coursework.
  - [Computer Engineering](https://ece.umd.edu/undergraduate/degrees/bs-computer-engineering) — hardware/software interaction, circuits, systems, programming, and engineering; this is also an LEP and must be evaluated separately.
- - [Immersive Media Design](https://imd.umd.edu/undergraduate/) — technical or creative pathways combining computing, interactive media, and design; verify the applicable LEP and track rules.
+ - [Immersive Media Design](https://imd.umd.edu/about/degree-programs) — technical or creative pathways combining computing, interactive media, and design; verify the applicable LEP and track rules.
  - [Social Data Science](https://sdsc.umd.edu/) — data science applied to social-science domains, with programming, data analysis, and domain specialization.
  - [Technology and Information Design](https://ischool.umd.edu/academics/undergraduate/technology-and-information-design/) — user-centered technology and information design, with less emphasis on the traditional CS theory sequence.
  - Other options listed on UMD's [Computing Majors](https://studentsuccess.umd.edu/computing-majors) page, including geospatial data science, cybersecurity-related pathways, and biocomputational programs where the student's interests and preparation align.
