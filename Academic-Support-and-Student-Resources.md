@@ -15,7 +15,7 @@ For immediate safety concerns, sexual-misconduct disclosures, behavioral concern
 ## Other resources
 
  - [Support Programs and Learning Centers](https://www.montgomerycollege.edu/academics/support/index.html)
- - [Financial Aid](https://www.montgomerycollege.edu/paying-for-college/financial-aid.html)
+ - [Financial Aid](https://www.montgomerycollege.edu/paying-for-college/financial-aid/)
  - [Student Career and Employment Services](https://www.montgomerycollege.edu/life-at-mc/student-career-and-employment-services/)
  - [MC Library](https://library.montgomerycollege.edu/)
 
