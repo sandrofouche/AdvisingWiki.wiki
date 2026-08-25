@@ -5,6 +5,7 @@
 ### All Advising
 
  - [All Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/All-Advising)
+   - [Advisor Quick Links](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Quick-Links)
    - [Advising Roadmap](https://github.com/sandrofouche/AdvisingWiki/wiki/Advising-Roadmap)
    - [Advisor Quick Reference](https://github.com/sandrofouche/AdvisingWiki/wiki/FAQ)
    - [Contacts and Forms](https://github.com/sandrofouche/AdvisingWiki/wiki/Department-Contacts-and-Forms)

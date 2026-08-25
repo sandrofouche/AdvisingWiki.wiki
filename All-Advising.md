@@ -2,6 +2,7 @@
 
 Use this section for reference pages that apply to every advising conversation, regardless of a student’s program, prior education, or transfer objective.
 
+ - [Advisor Quick Links](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Quick-Links) — SAR, Starfish, current Program Advising Guides, GEIR lists, and placement resources
  - [Advising Roadmap](https://github.com/sandrofouche/AdvisingWiki/wiki/Advising-Roadmap) — the complete faculty-advising workflow
  - [Getting Started](https://github.com/sandrofouche/AdvisingWiki/wiki/Getting-Started) — intake prompts and information to collect
  - [Advisor Quick Reference](https://github.com/sandrofouche/AdvisingWiki/wiki/FAQ) — common advising questions and the appropriate detailed reference

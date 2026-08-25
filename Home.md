@@ -24,7 +24,7 @@ flowchart TD
 
 ## Follow the branch
 
-1. **Urgent, sensitive, accommodation, conduct, safety, or exception issue?** Start with [Advisor Referral and Escalation](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation). For ordinary contacts, forms, and quick prompts, use [All Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/All-Advising).
+1. **Urgent, sensitive, accommodation, conduct, safety, or exception issue?** Start with [Advisor Referral and Escalation](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Referral-and-Escalation). For ordinary contacts, forms, and quick prompts, use [All Advising](https://github.com/sandrofouche/AdvisingWiki/wiki/All-Advising). For SAR, Starfish, Program Advising Guides, GEIR, and placement resources, use [Advisor Quick Links](https://github.com/sandrofouche/AdvisingWiki/wiki/Advisor-Quick-Links).
 2. **Prior bachelor's degree or returning after a significant break?** Use [Returning and Post-Baccalaureate Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Returning-and-Post-Baccalaureate-Students), then [Post-Baccalaureate and Master's Pathways](https://github.com/sandrofouche/AdvisingWiki/wiki/Post-Baccalaureate-and-Masters-Pathways) when graduate preparation is the actual goal.
 3. **Prospective student, new student, placement, or first registration?** Use [Prospective and New Students](https://github.com/sandrofouche/AdvisingWiki/wiki/Prospective-and-New-Students).
 4. **Which MC program, degree, or certificate fits?** Use [Choosing an MC Program or Credential](https://github.com/sandrofouche/AdvisingWiki/wiki/Choosing-an-MC-Program-or-Credential).
